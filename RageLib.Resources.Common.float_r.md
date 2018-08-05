@@ -24,8 +24,8 @@ public class float_r : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Length` | __ |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `Length` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

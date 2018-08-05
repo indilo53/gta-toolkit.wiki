@@ -19,12 +19,12 @@ public class ResourceSimpleArrayArray64
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` ResourceSimpleArrayArray64 ()` | __
+| method | ` ResourceSimpleArrayArray64 ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Length` | _Gets the length of the data block._ |
+| property | `Length` | _Gets the length of the data block._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

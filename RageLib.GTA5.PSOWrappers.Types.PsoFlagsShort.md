@@ -18,14 +18,14 @@ public class PsoFlagsShort : IPsoValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` PsoFlagsShort ()` | __
-| [[/images/method.jpg]] | ` PsoFlagsShort (byte value)` | __
-| [[/images/method.jpg]] | ` PsoFlagsShort (PsoEnumInfo typeInfo, byte value)` | __
+| method | ` PsoFlagsShort ()` | __
+| method | ` PsoFlagsShort (byte value)` | __
+| method | ` PsoFlagsShort (PsoEnumInfo typeInfo, byte value)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

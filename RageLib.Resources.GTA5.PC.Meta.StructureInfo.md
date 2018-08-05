@@ -24,14 +24,14 @@ public class StructureInfo : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `EntriesCount` | __ |
-| [[/images/property.jpg]] | `EntriesPointer` | __ |
-| [[/images/property.jpg]] | `StructureKey` | __ |
-| [[/images/property.jpg]] | `StructureLength` | __ |
-| [[/images/property.jpg]] | `StructureNameHash` | __ |
-| [[/images/property.jpg]] | `Unknown_1Ch` | __ |
-| [[/images/property.jpg]] | `Unknown_8h` | __ |
-| [[/images/property.jpg]] | `Unknown_Ch` | __ |
+| property | `EntriesCount` | __ |
+| property | `EntriesPointer` | __ |
+| property | `StructureKey` | __ |
+| property | `StructureLength` | __ |
+| property | `StructureNameHash` | __ |
+| property | `Unknown_1Ch` | __ |
+| property | `Unknown_8h` | __ |
+| property | `Unknown_Ch` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

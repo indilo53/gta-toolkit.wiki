@@ -18,13 +18,13 @@ public class MetaByte_Enum : IMetaValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaByte_Enum ()` | __
-| [[/images/method.jpg]] | ` MetaByte_Enum (byte value)` | __
+| method | ` MetaByte_Enum ()` | __
+| method | ` MetaByte_Enum (byte value)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

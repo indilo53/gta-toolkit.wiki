@@ -19,16 +19,16 @@ public class PartialStream
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` PartialStream (Stream baseStream, GetOffsetDelegate getOffsetDelegate, GetLengthDelegate getLengthDelegate, SetLengthDelegate setLengthDelegate=null)` | __
+| method | ` PartialStream (Stream baseStream, GetOffsetDelegate getOffsetDelegate, GetLengthDelegate getLengthDelegate, SetLengthDelegate setLengthDelegate=null)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `CanRead` | _Gets a value indicating whether the stream supports reading._ |
-| [[/images/property.jpg]] | `CanSeek` | _Gets a value indicating whether the stream supports seeking._ |
-| [[/images/property.jpg]] | `CanWrite` | _Gets a value indicating whether the stream supports writing._ |
-| [[/images/property.jpg]] | `Length` | _Gets the length of the stream._ |
-| [[/images/property.jpg]] | `Position` | _Gets or sets the position within the stream._ |
+| property | `CanRead` | _Gets a value indicating whether the stream supports reading._ |
+| property | `CanSeek` | _Gets a value indicating whether the stream supports seeking._ |
+| property | `CanWrite` | _Gets a value indicating whether the stream supports writing._ |
+| property | `Length` | _Gets the length of the stream._ |
+| property | `Position` | _Gets or sets the position within the stream._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

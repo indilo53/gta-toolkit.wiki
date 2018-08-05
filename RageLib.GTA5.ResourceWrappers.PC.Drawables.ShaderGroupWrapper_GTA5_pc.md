@@ -18,13 +18,13 @@ public class ShaderGroupWrapper_GTA5_pc : IShaderGroup
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` ShaderGroupWrapper_GTA5_pc (ShaderGroup shaderGroup)` | __
+| method | ` ShaderGroupWrapper_GTA5_pc (ShaderGroup shaderGroup)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Shaders` | __ |
-| [[/images/property.jpg]] | `TextureDictionary` | __ |
+| property | `Shaders` | __ |
+| property | `TextureDictionary` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

@@ -18,14 +18,14 @@ public class MetaArrayOfBytes : IMetaValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaArrayOfBytes ()` | __
-| [[/images/method.jpg]] | ` MetaArrayOfBytes (byte[] value)` | __
-| [[/images/method.jpg]] | ` MetaArrayOfBytes (StructureEntryInfo info)` | __
+| method | ` MetaArrayOfBytes ()` | __
+| method | ` MetaArrayOfBytes (byte[] value)` | __
+| method | ` MetaArrayOfBytes (StructureEntryInfo info)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

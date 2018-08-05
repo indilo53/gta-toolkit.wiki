@@ -25,8 +25,8 @@ public class uint_r : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Length` | _Gets the length of the uint._ |
-| [[/images/property.jpg]] | `Value` | _Gets or sets the uint value._ |
+| property | `Length` | _Gets the length of the uint._ |
+| property | `Value` | _Gets or sets the uint value._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

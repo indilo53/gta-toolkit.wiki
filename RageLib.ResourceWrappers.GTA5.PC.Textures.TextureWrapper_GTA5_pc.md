@@ -19,19 +19,19 @@ public class TextureWrapper_GTA5_pc : ITexture
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` TextureWrapper_GTA5_pc ()` | __
-| [[/images/method.jpg]] | ` TextureWrapper_GTA5_pc (TextureDX11 texture)` | __
+| method | ` TextureWrapper_GTA5_pc ()` | __
+| method | ` TextureWrapper_GTA5_pc (TextureDX11 texture)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Format` | __ |
-| [[/images/property.jpg]] | `Height` | __ |
-| [[/images/property.jpg]] | `Levels` | __ |
-| [[/images/property.jpg]] | `MipMapLevels` | __ |
-| [[/images/property.jpg]] | `Name` | __ |
-| [[/images/property.jpg]] | `Stride` | __ |
-| [[/images/property.jpg]] | `Width` | __ |
+| property | `Format` | __ |
+| property | `Height` | __ |
+| property | `Levels` | __ |
+| property | `MipMapLevels` | __ |
+| property | `Name` | __ |
+| property | `Stride` | __ |
+| property | `Width` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

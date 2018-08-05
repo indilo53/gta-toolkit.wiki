@@ -24,8 +24,8 @@ public class RageArchiveWrapper7 : IArchive
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `FileName` | __ |
-| [[/images/property.jpg]] | `Root` | _Gets the root directory of the archive._ |
+| property | `FileName` | __ |
+| property | `Root` | _Gets the root directory of the archive._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

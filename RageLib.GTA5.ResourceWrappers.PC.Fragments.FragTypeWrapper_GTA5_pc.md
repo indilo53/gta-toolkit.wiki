@@ -18,13 +18,13 @@ public class FragTypeWrapper_GTA5_pc : IFragType
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` FragTypeWrapper_GTA5_pc (FragType fragType)` | __
+| method | ` FragTypeWrapper_GTA5_pc (FragType fragType)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Drawable1` | __ |
-| [[/images/property.jpg]] | `Drawable2` | __ |
+| property | `Drawable1` | __ |
+| property | `Drawable2` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

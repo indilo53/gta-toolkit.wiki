@@ -21,9 +21,9 @@ public class PsoFile
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `DataMappingSection` | __ |
-| [[/images/property.jpg]] | `DataSection` | __ |
-| [[/images/property.jpg]] | `DefinitionSection` | __ |
+| property | `DataMappingSection` | __ |
+| property | `DataSection` | __ |
+| property | `DefinitionSection` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

@@ -24,10 +24,10 @@ public class DataBlock : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Data` | __ |
-| [[/images/property.jpg]] | `DataLength` | __ |
-| [[/images/property.jpg]] | `DataPointer` | __ |
-| [[/images/property.jpg]] | `StructureNameHash` | __ |
+| property | `Data` | __ |
+| property | `DataLength` | __ |
+| property | `DataPointer` | __ |
+| property | `StructureNameHash` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

@@ -18,13 +18,13 @@ public class DrawableWrapper_GTA5_pc : IDrawable
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` DrawableWrapper_GTA5_pc (GtaDrawable drawable)` | __
+| method | ` DrawableWrapper_GTA5_pc (GtaDrawable drawable)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Name` | __ |
-| [[/images/property.jpg]] | `ShaderGroup` | __ |
+| property | `Name` | __ |
+| property | `ShaderGroup` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

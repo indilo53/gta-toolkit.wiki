@@ -18,12 +18,12 @@ public class ParticlesWrapper_GTA5_pc : IParticles
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` ParticlesWrapper_GTA5_pc (ParticleEffectsList particles)` | __
+| method | ` ParticlesWrapper_GTA5_pc (ParticleEffectsList particles)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `TextureDictionary` | __ |
+| property | `TextureDictionary` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

@@ -21,9 +21,9 @@ public class PsoEnumXml
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Entries` | __ |
-| [[/images/property.jpg]] | `NameHash` | __ |
-| [[/images/property.jpg]] | `NameHashAsHex` | __ |
+| property | `Entries` | __ |
+| property | `NameHash` | __ |
+| property | `NameHashAsHex` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

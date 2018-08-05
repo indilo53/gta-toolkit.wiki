@@ -20,12 +20,12 @@ public class FragmentFileWrapper_GTA5_pc : IFragmentFile
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` FragmentFileWrapper_GTA5_pc ()` | __
+| method | ` FragmentFileWrapper_GTA5_pc ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `FragType` | _Gets the fragtype._ |
+| property | `FragType` | _Gets the fragtype._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

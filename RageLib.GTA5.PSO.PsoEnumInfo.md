@@ -22,9 +22,9 @@ public class PsoEnumInfo : PsoElementInfo
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Entries` | __ |
-| [[/images/property.jpg]] | `EntriesCount` | __ |
-| [[/images/property.jpg]] | `Type` | __ |
+| property | `Entries` | __ |
+| property | `EntriesCount` | __ |
+| property | `Type` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

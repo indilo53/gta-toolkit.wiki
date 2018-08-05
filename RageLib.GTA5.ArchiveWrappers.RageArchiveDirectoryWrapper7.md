@@ -23,7 +23,7 @@ public class RageArchiveDirectoryWrapper7 : IArchiveDirectory
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Name` | _Gets or sets the name of the directory._ |
+| property | `Name` | _Gets or sets the name of the directory._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

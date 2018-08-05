@@ -18,17 +18,17 @@ public class MetaDataWriter : DataWriter
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaDataWriter ()` | __
-| [[/images/method.jpg]] | ` MetaDataWriter (Endianess e)` | __
+| method | ` MetaDataWriter ()` | __
+| method | ` MetaDataWriter (Endianess e)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `BlockIndex` | __ |
-| [[/images/property.jpg]] | `Blocks` | __ |
-| [[/images/property.jpg]] | `BlocksCount` | __ |
-| [[/images/property.jpg]] | `Length` | __ |
-| [[/images/property.jpg]] | `Position` | __ |
+| property | `BlockIndex` | __ |
+| property | `Blocks` | __ |
+| property | `BlocksCount` | __ |
+| property | `Length` | __ |
+| property | `Position` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

@@ -18,12 +18,12 @@ public class PsoStructure : IPsoValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` PsoStructure (PsoFile pso, PsoStructureInfo structureInfo, PsoElementIndexInfo entryIndexInfo, PsoStructureEntryInfo entryInfo)` | __
+| method | ` PsoStructure (PsoFile pso, PsoStructureInfo structureInfo, PsoElementIndexInfo entryIndexInfo, PsoStructureEntryInfo entryInfo)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Values` | __ |
+| property | `Values` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

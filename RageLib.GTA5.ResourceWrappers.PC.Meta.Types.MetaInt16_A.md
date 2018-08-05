@@ -18,13 +18,13 @@ public class MetaInt16_A : IMetaValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaInt16_A ()` | __
-| [[/images/method.jpg]] | ` MetaInt16_A (short value)` | __
+| method | ` MetaInt16_A ()` | __
+| method | ` MetaInt16_A (short value)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

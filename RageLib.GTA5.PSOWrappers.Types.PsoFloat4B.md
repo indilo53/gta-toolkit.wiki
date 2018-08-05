@@ -18,15 +18,15 @@ public class PsoFloat4B : IPsoValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` PsoFloat4B ()` | __
+| method | ` PsoFloat4B ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `W` | __ |
-| [[/images/property.jpg]] | `X` | __ |
-| [[/images/property.jpg]] | `Y` | __ |
-| [[/images/property.jpg]] | `Z` | __ |
+| property | `W` | __ |
+| property | `X` | __ |
+| property | `Y` | __ |
+| property | `Z` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

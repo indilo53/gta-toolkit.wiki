@@ -21,12 +21,12 @@ public class PsoDataMappingSection
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Entries` | __ |
-| [[/images/property.jpg]] | `EntriesCount` | __ |
-| [[/images/property.jpg]] | `Ident` | __ |
-| [[/images/property.jpg]] | `Length` | __ |
-| [[/images/property.jpg]] | `RootIndex` | __ |
-| [[/images/property.jpg]] | `Unknown_Eh` | __ |
+| property | `Entries` | __ |
+| property | `EntriesCount` | __ |
+| property | `Ident` | __ |
+| property | `Length` | __ |
+| property | `RootIndex` | __ |
+| property | `Unknown_Eh` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

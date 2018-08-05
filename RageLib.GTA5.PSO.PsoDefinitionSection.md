@@ -21,7 +21,7 @@ public class PsoDefinitionSection
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Ident` | __ |
+| property | `Ident` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

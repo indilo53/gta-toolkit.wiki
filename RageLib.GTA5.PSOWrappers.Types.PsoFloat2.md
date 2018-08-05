@@ -18,13 +18,13 @@ public class PsoFloat2 : IPsoValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` PsoFloat2 ()` | __
+| method | ` PsoFloat2 ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `X` | __ |
-| [[/images/property.jpg]] | `Y` | __ |
+| property | `X` | __ |
+| property | `Y` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

@@ -22,12 +22,12 @@ public class PsoStructureInfo : PsoElementInfo
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Entries` | __ |
-| [[/images/property.jpg]] | `EntriesCount` | __ |
-| [[/images/property.jpg]] | `StructureLength` | __ |
-| [[/images/property.jpg]] | `Type` | __ |
-| [[/images/property.jpg]] | `Unk` | __ |
-| [[/images/property.jpg]] | `Unk_Ch` | __ |
+| property | `Entries` | __ |
+| property | `EntriesCount` | __ |
+| property | `StructureLength` | __ |
+| property | `Type` | __ |
+| property | `Unk` | __ |
+| property | `Unk_Ch` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

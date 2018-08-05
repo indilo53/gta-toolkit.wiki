@@ -21,10 +21,10 @@ public class MetaStructureArrayTypeXml
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `ArrayType` | __ |
-| [[/images/property.jpg]] | `Type` | __ |
-| [[/images/property.jpg]] | `TypeHash` | __ |
-| [[/images/property.jpg]] | `TypeHashAsHex` | __ |
+| property | `ArrayType` | __ |
+| property | `Type` | __ |
+| property | `TypeHash` | __ |
+| property | `TypeHashAsHex` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

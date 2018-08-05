@@ -24,7 +24,7 @@ public class RAGE_Vector4 : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Length` | __ |
+| property | `Length` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

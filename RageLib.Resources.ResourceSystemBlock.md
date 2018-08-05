@@ -157,8 +157,8 @@ public class ResourceSystemBlock : IResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Length` | _Gets the length of the data block._ |
-| [[/images/property.jpg]] | `Position` | _Gets or sets the position of the data block._ |
+| property | `Length` | _Gets the length of the data block._ |
+| property | `Position` | _Gets or sets the position of the data block._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

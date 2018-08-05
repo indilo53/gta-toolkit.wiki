@@ -21,14 +21,14 @@ public class MetaStructureXml
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Entries` | __ |
-| [[/images/property.jpg]] | `Key` | __ |
-| [[/images/property.jpg]] | `KeyAsHex` | __ |
-| [[/images/property.jpg]] | `Length` | __ |
-| [[/images/property.jpg]] | `NameHash` | __ |
-| [[/images/property.jpg]] | `NameHashAsHex` | __ |
-| [[/images/property.jpg]] | `Unknown` | __ |
-| [[/images/property.jpg]] | `UnknownAsHex` | __ |
+| property | `Entries` | __ |
+| property | `Key` | __ |
+| property | `KeyAsHex` | __ |
+| property | `Length` | __ |
+| property | `NameHash` | __ |
+| property | `NameHashAsHex` | __ |
+| property | `Unknown` | __ |
+| property | `UnknownAsHex` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

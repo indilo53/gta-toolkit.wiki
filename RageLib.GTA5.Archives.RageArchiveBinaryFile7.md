@@ -24,12 +24,12 @@ public class RageArchiveBinaryFile7 : IRageArchiveFileEntry7
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `FileOffset` | __ |
-| [[/images/property.jpg]] | `FileSize` | __ |
-| [[/images/property.jpg]] | `FileUncompressedSize` | __ |
-| [[/images/property.jpg]] | `IsEncrypted` | __ |
-| [[/images/property.jpg]] | `Name` | __ |
-| [[/images/property.jpg]] | `NameOffset` | __ |
+| property | `FileOffset` | __ |
+| property | `FileSize` | __ |
+| property | `FileUncompressedSize` | __ |
+| property | `IsEncrypted` | __ |
+| property | `Name` | __ |
+| property | `NameOffset` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

@@ -19,13 +19,13 @@ public class AesEncryption : IEncryptionAlgorithm
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` AesEncryption (byte[] key, int rounds=1)` | __
+| method | ` AesEncryption (byte[] key, int rounds=1)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Key` | __ |
-| [[/images/property.jpg]] | `Rounds` | __ |
+| property | `Key` | __ |
+| property | `Rounds` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

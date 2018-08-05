@@ -21,8 +21,8 @@ public class RbfEntryDescription
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Name` | __ |
-| [[/images/property.jpg]] | `Type` | __ |
+| property | `Name` | __ |
+| property | `Type` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

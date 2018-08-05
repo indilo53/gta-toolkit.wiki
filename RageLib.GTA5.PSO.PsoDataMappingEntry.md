@@ -21,10 +21,10 @@ public class PsoDataMappingEntry
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Length` | __ |
-| [[/images/property.jpg]] | `NameHash` | __ |
-| [[/images/property.jpg]] | `Offset` | __ |
-| [[/images/property.jpg]] | `Unknown_8h` | __ |
+| property | `Length` | __ |
+| property | `NameHash` | __ |
+| property | `Offset` | __ |
+| property | `Unknown_8h` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

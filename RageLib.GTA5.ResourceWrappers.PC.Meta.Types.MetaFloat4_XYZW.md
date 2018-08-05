@@ -18,16 +18,16 @@ public class MetaFloat4_XYZW : IMetaValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaFloat4_XYZW ()` | __
-| [[/images/method.jpg]] | ` MetaFloat4_XYZW (float x, float y, float z, float w)` | __
+| method | ` MetaFloat4_XYZW ()` | __
+| method | ` MetaFloat4_XYZW (float x, float y, float z, float w)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `W` | __ |
-| [[/images/property.jpg]] | `X` | __ |
-| [[/images/property.jpg]] | `Y` | __ |
-| [[/images/property.jpg]] | `Z` | __ |
+| property | `W` | __ |
+| property | `X` | __ |
+| property | `Y` | __ |
+| property | `Z` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

@@ -21,8 +21,8 @@ public class MetaInformationXml
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Enums` | __ |
-| [[/images/property.jpg]] | `Structures` | __ |
+| property | `Enums` | __ |
+| property | `Structures` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

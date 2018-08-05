@@ -18,15 +18,15 @@ public class PsoDataReader : DataReader
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` PsoDataReader (PsoFile psoFile)` | __
+| method | ` PsoDataReader (PsoFile psoFile)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `CurrentSectionHash` | __ |
-| [[/images/property.jpg]] | `CurrentSectionIndex` | __ |
-| [[/images/property.jpg]] | `Length` | __ |
-| [[/images/property.jpg]] | `Position` | __ |
+| property | `CurrentSectionHash` | __ |
+| property | `CurrentSectionIndex` | __ |
+| property | `Length` | __ |
+| property | `Position` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

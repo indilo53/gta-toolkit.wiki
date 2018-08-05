@@ -18,14 +18,14 @@ public class MetaDataBlockPointer : IMetaValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaDataBlockPointer (StructureEntryInfo info)` | __
-| [[/images/method.jpg]] | ` MetaDataBlockPointer (StructureEntryInfo info, byte[] data)` | __
+| method | ` MetaDataBlockPointer (StructureEntryInfo info)` | __
+| method | ` MetaDataBlockPointer (StructureEntryInfo info, byte[] data)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `BlockIndex` | __ |
-| [[/images/property.jpg]] | `Data` | __ |
+| property | `BlockIndex` | __ |
+| property | `Data` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

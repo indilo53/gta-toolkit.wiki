@@ -24,12 +24,12 @@ public class StructureEntryInfo : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `DataOffset` | __ |
-| [[/images/property.jpg]] | `DataType` | __ |
-| [[/images/property.jpg]] | `EntryNameHash` | __ |
-| [[/images/property.jpg]] | `ReferenceKey` | __ |
-| [[/images/property.jpg]] | `ReferenceTypeIndex` | __ |
-| [[/images/property.jpg]] | `Unknown_9h` | __ |
+| property | `DataOffset` | __ |
+| property | `DataType` | __ |
+| property | `EntryNameHash` | __ |
+| property | `ReferenceKey` | __ |
+| property | `ReferenceTypeIndex` | __ |
+| property | `Unknown_9h` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

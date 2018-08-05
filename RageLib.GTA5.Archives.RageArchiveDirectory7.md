@@ -23,10 +23,10 @@ public class RageArchiveDirectory7 : IRageArchiveEntry7
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `EntriesCount` | __ |
-| [[/images/property.jpg]] | `EntriesIndex` | __ |
-| [[/images/property.jpg]] | `Name` | __ |
-| [[/images/property.jpg]] | `NameOffset` | __ |
+| property | `EntriesCount` | __ |
+| property | `EntriesIndex` | __ |
+| property | `Name` | __ |
+| property | `NameOffset` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

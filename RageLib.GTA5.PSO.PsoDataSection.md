@@ -21,7 +21,7 @@ public class PsoDataSection
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Data` | __ |
+| property | `Data` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

@@ -22,9 +22,9 @@ public class MetaGeneric : IMetaValue
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `BlockIndex` | __ |
-| [[/images/property.jpg]] | `Offset` | __ |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `BlockIndex` | __ |
+| property | `Offset` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

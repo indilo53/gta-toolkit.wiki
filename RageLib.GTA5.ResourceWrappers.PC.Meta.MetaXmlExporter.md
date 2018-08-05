@@ -17,12 +17,12 @@ public class MetaXmlExporter
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaXmlExporter ()` | __
+| method | ` MetaXmlExporter ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `HashMapping` | __ |
+| property | `HashMapping` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

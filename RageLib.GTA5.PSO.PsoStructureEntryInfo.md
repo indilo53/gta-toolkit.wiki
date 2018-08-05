@@ -17,8 +17,8 @@ public class PsoStructureEntryInfo
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` PsoStructureEntryInfo ()` | __
-| [[/images/method.jpg]] | ` PsoStructureEntryInfo (int nameHash, DataType type, byte unk5, short dataOffset, int referenceKey)` | __
+| method | ` PsoStructureEntryInfo ()` | __
+| method | ` PsoStructureEntryInfo (int nameHash, DataType type, byte unk5, short dataOffset, int referenceKey)` | __
 #### Properties
 
 | :white_large_square: | name | description |

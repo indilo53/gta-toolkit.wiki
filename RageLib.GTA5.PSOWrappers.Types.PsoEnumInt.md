@@ -18,15 +18,15 @@ public class PsoEnumInt : IPsoValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` PsoEnumInt ()` | __
-| [[/images/method.jpg]] | ` PsoEnumInt (int value)` | __
-| [[/images/method.jpg]] | ` PsoEnumInt (PsoEnumInfo typeInfo, int value)` | __
+| method | ` PsoEnumInt ()` | __
+| method | ` PsoEnumInt (int value)` | __
+| method | ` PsoEnumInt (PsoEnumInfo typeInfo, int value)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `TypeInfo` | __ |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `TypeInfo` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

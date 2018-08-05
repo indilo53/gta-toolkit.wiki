@@ -18,12 +18,12 @@ public class MetaStructure : IMetaValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaStructure (MetaFile meta, StructureInfo info)` | __
+| method | ` MetaStructure (MetaFile meta, StructureInfo info)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Values` | __ |
+| property | `Values` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

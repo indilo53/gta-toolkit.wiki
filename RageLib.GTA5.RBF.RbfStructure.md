@@ -22,7 +22,7 @@ public class RbfStructure : IRbfType
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Name` | __ |
+| property | `Name` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

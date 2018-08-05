@@ -18,13 +18,13 @@ public class MetaByte_A : IMetaValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaByte_A ()` | __
-| [[/images/method.jpg]] | ` MetaByte_A (sbyte value)` | __
+| method | ` MetaByte_A ()` | __
+| method | ` MetaByte_A (sbyte value)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

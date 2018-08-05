@@ -17,12 +17,12 @@ public class PsoXmlExporter
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` PsoXmlExporter ()` | __
+| method | ` PsoXmlExporter ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `HashMapping` | __ |
+| property | `HashMapping` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

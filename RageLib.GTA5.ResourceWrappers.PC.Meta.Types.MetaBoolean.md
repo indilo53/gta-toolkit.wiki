@@ -18,13 +18,13 @@ public class MetaBoolean : IMetaValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaBoolean ()` | __
-| [[/images/method.jpg]] | ` MetaBoolean (bool value)` | __
+| method | ` MetaBoolean ()` | __
+| method | ` MetaBoolean (bool value)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

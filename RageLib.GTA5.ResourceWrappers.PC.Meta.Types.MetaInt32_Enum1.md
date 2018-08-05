@@ -18,13 +18,13 @@ public class MetaInt32_Enum1 : IMetaValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaInt32_Enum1 ()` | __
-| [[/images/method.jpg]] | ` MetaInt32_Enum1 (int value)` | __
+| method | ` MetaInt32_Enum1 ()` | __
+| method | ` MetaInt32_Enum1 (int value)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

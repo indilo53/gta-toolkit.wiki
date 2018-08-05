@@ -25,8 +25,8 @@ public class byte_r : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Length` | _Gets the length of the byte._ |
-| [[/images/property.jpg]] | `Value` | _Gets or sets the byte value._ |
+| property | `Length` | _Gets the length of the byte._ |
+| property | `Value` | _Gets or sets the byte value._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

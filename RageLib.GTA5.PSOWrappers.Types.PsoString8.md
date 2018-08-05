@@ -18,13 +18,13 @@ public class PsoString8 : IPsoValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` PsoString8 ()` | __
-| [[/images/method.jpg]] | ` PsoString8 (int value)` | __
+| method | ` PsoString8 ()` | __
+| method | ` PsoString8 (int value)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

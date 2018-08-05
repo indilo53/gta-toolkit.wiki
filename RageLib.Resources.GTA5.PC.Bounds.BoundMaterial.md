@@ -24,8 +24,8 @@ public class BoundMaterial : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `PedDensity` | __ |
-| [[/images/property.jpg]] | `RoomId` | __ |
+| property | `PedDensity` | __ |
+| property | `RoomId` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

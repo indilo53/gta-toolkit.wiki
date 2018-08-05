@@ -24,8 +24,8 @@ public class RageArchiveResourceFileWrapper7 : IArchiveResourceFile
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Name` | _Gets or sets the name of the file._ |
-| [[/images/property.jpg]] | `Size` | _Gets the size of the file._ |
+| property | `Name` | _Gets or sets the name of the file._ |
+| property | `Size` | _Gets the size of the file._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

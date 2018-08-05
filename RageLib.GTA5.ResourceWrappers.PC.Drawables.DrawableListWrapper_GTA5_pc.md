@@ -19,14 +19,14 @@ public class DrawableListWrapper_GTA5_pc : IDrawableList
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` DrawableListWrapper_GTA5_pc (IList< GtaDrawable > list)` | __
+| method | ` DrawableListWrapper_GTA5_pc (IList< GtaDrawable > list)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Count` | __ |
-| [[/images/property.jpg]] | `IsReadOnly` | __ |
-| [[/images/property.jpg]] | `this[int index]` | __ |
+| property | `Count` | __ |
+| property | `IsReadOnly` | __ |
+| property | `this[int index]` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

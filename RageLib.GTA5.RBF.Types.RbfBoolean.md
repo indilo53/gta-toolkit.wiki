@@ -22,8 +22,8 @@ public class RbfBoolean : IRbfType
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Name` | __ |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `Name` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

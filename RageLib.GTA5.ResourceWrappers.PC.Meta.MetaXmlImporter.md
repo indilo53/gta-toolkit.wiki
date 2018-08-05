@@ -17,7 +17,7 @@ public class MetaXmlImporter
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaXmlImporter (MetaInformationXml xmlinfos)` | __
+| method | ` MetaXmlImporter (MetaInformationXml xmlinfos)` | __
 #### Properties
 
 | :white_large_square: | name | description |

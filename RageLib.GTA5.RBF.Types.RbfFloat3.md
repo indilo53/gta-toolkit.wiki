@@ -22,10 +22,10 @@ public class RbfFloat3 : IRbfType
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Name` | __ |
-| [[/images/property.jpg]] | `X` | __ |
-| [[/images/property.jpg]] | `Y` | __ |
-| [[/images/property.jpg]] | `Z` | __ |
+| property | `Name` | __ |
+| property | `X` | __ |
+| property | `Y` | __ |
+| property | `Z` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

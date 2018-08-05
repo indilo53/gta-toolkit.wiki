@@ -25,10 +25,10 @@ public class ResourcePointerArray : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Count` | __ |
-| [[/images/property.jpg]] | `IsReadOnly` | __ |
-| [[/images/property.jpg]] | `Length` | __ |
-| [[/images/property.jpg]] | `this[int index]` | __ |
+| property | `Count` | __ |
+| property | `IsReadOnly` | __ |
+| property | `Length` | __ |
+| property | `this[int index]` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

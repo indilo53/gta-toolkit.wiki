@@ -18,13 +18,13 @@ public class MetaFloat : IMetaValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaFloat ()` | __
-| [[/images/method.jpg]] | ` MetaFloat (float value)` | __
+| method | ` MetaFloat ()` | __
+| method | ` MetaFloat (float value)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

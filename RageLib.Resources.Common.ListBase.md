@@ -20,15 +20,15 @@ public class ListBase : ResourceSystemBlock
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` ListBase ()` | __
+| method | ` ListBase ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Count` | __ |
-| [[/images/property.jpg]] | `Data` | __ |
-| [[/images/property.jpg]] | `IsReadOnly` | __ |
-| [[/images/property.jpg]] | `this[int index]` | __ |
+| property | `Count` | __ |
+| property | `Data` | __ |
+| property | `IsReadOnly` | __ |
+| property | `this[int index]` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

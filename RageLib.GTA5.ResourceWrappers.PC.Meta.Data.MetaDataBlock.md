@@ -17,13 +17,13 @@ public class MetaDataBlock
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaDataBlock (int nameHash, Stream stream)` | __
+| method | ` MetaDataBlock (int nameHash, Stream stream)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `NameHash` | __ |
-| [[/images/property.jpg]] | `Stream` | __ |
+| property | `NameHash` | __ |
+| property | `Stream` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

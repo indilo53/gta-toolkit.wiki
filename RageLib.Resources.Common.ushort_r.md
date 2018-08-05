@@ -25,8 +25,8 @@ public class ushort_r : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Length` | _Gets the length of the ushort._ |
-| [[/images/property.jpg]] | `Value` | _Gets or sets the ushort value._ |
+| property | `Length` | _Gets the length of the ushort._ |
+| property | `Value` | _Gets or sets the ushort value._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

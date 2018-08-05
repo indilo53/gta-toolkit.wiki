@@ -18,17 +18,17 @@ public class MetaCharPointer : IMetaValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaCharPointer ()` | __
-| [[/images/method.jpg]] | ` MetaCharPointer (string value)` | __
+| method | ` MetaCharPointer ()` | __
+| method | ` MetaCharPointer (string value)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `DataBlockIndex` | __ |
-| [[/images/property.jpg]] | `DataOffset` | __ |
-| [[/images/property.jpg]] | `StringCapacity` | __ |
-| [[/images/property.jpg]] | `StringLength` | __ |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `DataBlockIndex` | __ |
+| property | `DataOffset` | __ |
+| property | `StringCapacity` | __ |
+| property | `StringLength` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

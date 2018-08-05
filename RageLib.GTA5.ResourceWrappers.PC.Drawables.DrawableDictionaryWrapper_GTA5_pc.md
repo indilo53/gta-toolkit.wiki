@@ -18,12 +18,12 @@ public class DrawableDictionaryWrapper_GTA5_pc : IDrawableDictionary
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` DrawableDictionaryWrapper_GTA5_pc (GtaDrawableDictionary drawableDictionary)` | __
+| method | ` DrawableDictionaryWrapper_GTA5_pc (GtaDrawableDictionary drawableDictionary)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Drawables` | __ |
+| property | `Drawables` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

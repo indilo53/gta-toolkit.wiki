@@ -23,7 +23,7 @@ public class DrawableFileWrapper_GTA5_pc : IDrawableFile
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Drawable` | __ |
+| property | `Drawable` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

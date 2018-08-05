@@ -24,12 +24,12 @@ public class RageArchiveBinaryFileWrapper7 : IArchiveBinaryFile
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `CompressedSize` | _Gets the compressed size of the file._ |
-| [[/images/property.jpg]] | `IsCompressed` | _Gets or sets a value indicating whether the file is compressed._ |
-| [[/images/property.jpg]] | `IsEncrypted` | _Gets or sets a value indicating whether the file is encrypted._ |
-| [[/images/property.jpg]] | `Name` | _Gets or sets the name of the file._ |
-| [[/images/property.jpg]] | `Size` | __ |
-| [[/images/property.jpg]] | `UncompressedSize` | _Gets or sets a value indicating the uncompressed size of the file. This property can only be set if the file is compressed._ |
+| property | `CompressedSize` | _Gets the compressed size of the file._ |
+| property | `IsCompressed` | _Gets or sets a value indicating whether the file is compressed._ |
+| property | `IsEncrypted` | _Gets or sets a value indicating whether the file is encrypted._ |
+| property | `Name` | _Gets or sets the name of the file._ |
+| property | `Size` | __ |
+| property | `UncompressedSize` | _Gets or sets a value indicating the uncompressed size of the file. This property can only be set if the file is compressed._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

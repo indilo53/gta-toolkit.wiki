@@ -19,13 +19,13 @@ public class TextureDictionaryWrapper_GTA5_pc : ITextureDictionary
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` TextureDictionaryWrapper_GTA5_pc ()` | __
-| [[/images/method.jpg]] | ` TextureDictionaryWrapper_GTA5_pc (TextureDictionary baseClass)` | __
+| method | ` TextureDictionaryWrapper_GTA5_pc ()` | __
+| method | ` TextureDictionaryWrapper_GTA5_pc (TextureDictionary baseClass)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Textures` | __ |
+| property | `Textures` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

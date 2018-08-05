@@ -23,7 +23,7 @@ public class ParticlesFileWrapper_GTA5_pc : IParticlesFile
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Particles` | __ |
+| property | `Particles` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

@@ -24,8 +24,8 @@ public class EnumEntryInfo : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `EntryNameHash` | __ |
-| [[/images/property.jpg]] | `EntryValue` | __ |
+| property | `EntryNameHash` | __ |
+| property | `EntryValue` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

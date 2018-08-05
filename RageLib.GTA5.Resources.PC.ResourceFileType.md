@@ -17,13 +17,13 @@ public class ResourceFileType
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` ResourceFileType (string extension, int version)` | __
+| method | ` ResourceFileType (string extension, int version)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Extension` | __ |
-| [[/images/property.jpg]] | `Version` | __ |
+| property | `Extension` | __ |
+| property | `Version` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

@@ -18,13 +18,13 @@ public class MetaArrayOfChars : IMetaValue
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaArrayOfChars (StructureEntryInfo info)` | __
-| [[/images/method.jpg]] | ` MetaArrayOfChars (StructureEntryInfo inf, string value)` | __
+| method | ` MetaArrayOfChars (StructureEntryInfo info)` | __
+| method | ` MetaArrayOfChars (StructureEntryInfo inf, string value)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Value` | __ |
+| property | `Value` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

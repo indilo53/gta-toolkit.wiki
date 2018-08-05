@@ -24,12 +24,12 @@ public class RageArchiveResourceFile7 : IRageArchiveFileEntry7
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `FileOffset` | __ |
-| [[/images/property.jpg]] | `FileSize` | __ |
-| [[/images/property.jpg]] | `GraphicsFlags` | __ |
-| [[/images/property.jpg]] | `Name` | __ |
-| [[/images/property.jpg]] | `NameOffset` | __ |
-| [[/images/property.jpg]] | `SystemFlags` | __ |
+| property | `FileOffset` | __ |
+| property | `FileSize` | __ |
+| property | `GraphicsFlags` | __ |
+| property | `Name` | __ |
+| property | `NameOffset` | __ |
+| property | `SystemFlags` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

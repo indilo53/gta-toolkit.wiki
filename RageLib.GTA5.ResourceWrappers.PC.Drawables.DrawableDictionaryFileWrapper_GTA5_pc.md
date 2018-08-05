@@ -23,7 +23,7 @@ public class DrawableDictionaryFileWrapper_GTA5_pc : IDrawableDictionaryFile
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `DrawableDictionary` | __ |
+| property | `DrawableDictionary` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

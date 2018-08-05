@@ -18,8 +18,8 @@ public class KeyNotFoundException
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` KeyNotFoundException ()` | __
-| [[/images/method.jpg]] | ` KeyNotFoundException (string message)` | __
+| method | ` KeyNotFoundException ()` | __
+| method | ` KeyNotFoundException (string message)` | __
 #### Properties
 
 | :white_large_square: | name | description |

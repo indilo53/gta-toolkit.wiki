@@ -23,7 +23,7 @@ public class GTA5Crypto : IEncryptionAlgorithm
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Key` | __ |
+| property | `Key` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

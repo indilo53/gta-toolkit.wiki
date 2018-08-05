@@ -24,11 +24,11 @@ public class EnumInfo : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `EntriesCount` | __ |
-| [[/images/property.jpg]] | `EntriesPointer` | __ |
-| [[/images/property.jpg]] | `EnumKey` | __ |
-| [[/images/property.jpg]] | `EnumNameHash` | __ |
-| [[/images/property.jpg]] | `Unknown_14h` | __ |
+| property | `EntriesCount` | __ |
+| property | `EntriesPointer` | __ |
+| property | `EnumKey` | __ |
+| property | `EnumNameHash` | __ |
+| property | `Unknown_14h` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

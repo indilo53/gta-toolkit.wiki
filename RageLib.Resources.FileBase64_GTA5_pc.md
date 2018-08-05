@@ -41,7 +41,7 @@ public class FileBase64_GTA5_pc : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Length` | __ |
+| property | `Length` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

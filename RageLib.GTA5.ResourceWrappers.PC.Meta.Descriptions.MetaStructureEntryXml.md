@@ -21,15 +21,15 @@ public class MetaStructureEntryXml
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `ArrayType` | __ |
-| [[/images/property.jpg]] | `NameHash` | __ |
-| [[/images/property.jpg]] | `NameHashAsHex` | __ |
-| [[/images/property.jpg]] | `Offset` | __ |
-| [[/images/property.jpg]] | `Type` | __ |
-| [[/images/property.jpg]] | `TypeHash` | __ |
-| [[/images/property.jpg]] | `TypeHashAsHex` | __ |
-| [[/images/property.jpg]] | `Unknown` | __ |
-| [[/images/property.jpg]] | `UnknownAsHex` | __ |
+| property | `ArrayType` | __ |
+| property | `NameHash` | __ |
+| property | `NameHashAsHex` | __ |
+| property | `Offset` | __ |
+| property | `Type` | __ |
+| property | `TypeHash` | __ |
+| property | `TypeHashAsHex` | __ |
+| property | `Unknown` | __ |
+| property | `UnknownAsHex` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

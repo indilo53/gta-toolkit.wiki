@@ -25,8 +25,8 @@ public class string_r : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Length` | _Gets the length of the string._ |
-| [[/images/property.jpg]] | `Value` | _Gets or sets the string value._ |
+| property | `Length` | _Gets the length of the string._ |
+| property | `Value` | _Gets or sets the string value._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

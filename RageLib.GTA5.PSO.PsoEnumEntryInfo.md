@@ -17,14 +17,14 @@ public class PsoEnumEntryInfo
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` PsoEnumEntryInfo ()` | __
-| [[/images/method.jpg]] | ` PsoEnumEntryInfo (int nameHash, int key)` | __
+| method | ` PsoEnumEntryInfo ()` | __
+| method | ` PsoEnumEntryInfo (int nameHash, int key)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `EntryKey` | __ |
-| [[/images/property.jpg]] | `EntryNameHash` | __ |
+| property | `EntryKey` | __ |
+| property | `EntryNameHash` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

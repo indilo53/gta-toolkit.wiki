@@ -21,14 +21,14 @@ public class DataReader
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` DataReader (Stream stream, Endianess endianess=Endianess.LittleEndian)` | _Initializes a new data reader for the specified stream._
+| method | ` DataReader (Stream stream, Endianess endianess=Endianess.LittleEndian)` | _Initializes a new data reader for the specified stream._
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Endianess` | _Gets or sets the endianess of the underlying stream._ |
-| [[/images/property.jpg]] | `Length` | _Gets the length of the underlying stream._ |
-| [[/images/property.jpg]] | `Position` | _Gets or sets the position within the underlying stream._ |
+| property | `Endianess` | _Gets or sets the endianess of the underlying stream._ |
+| property | `Length` | _Gets the length of the underlying stream._ |
+| property | `Position` | _Gets or sets the position within the underlying stream._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

@@ -21,7 +21,7 @@ public class TextureDictionary : FileBase64_GTA5_pc
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` TextureDictionary ()` | __
+| method | ` TextureDictionary ()` | __
 #### Properties
 
 | :white_large_square: | name | description |

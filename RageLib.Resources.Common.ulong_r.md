@@ -25,8 +25,8 @@ public class ulong_r : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Length` | _Gets the length of the ulong._ |
-| [[/images/property.jpg]] | `Value` | _Gets or sets the ulong value._ |
+| property | `Length` | _Gets the length of the ulong._ |
+| property | `Value` | _Gets or sets the ulong value._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

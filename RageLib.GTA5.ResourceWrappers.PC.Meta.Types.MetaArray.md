@@ -22,10 +22,10 @@ public class MetaArray : IMetaValue
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `BlockIndex` | __ |
-| [[/images/property.jpg]] | `Entries` | __ |
-| [[/images/property.jpg]] | `NumberOfEntries` | __ |
-| [[/images/property.jpg]] | `Offset` | __ |
+| property | `BlockIndex` | __ |
+| property | `Entries` | __ |
+| property | `NumberOfEntries` | __ |
+| property | `Offset` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

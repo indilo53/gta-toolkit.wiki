@@ -20,12 +20,12 @@ public class TextureDictionaryFileWrapper_GTA5_pc : ITextureDictionaryFile
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` TextureDictionaryFileWrapper_GTA5_pc ()` | __
+| method | ` TextureDictionaryFileWrapper_GTA5_pc ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `TextureDictionary` | _Gets the texture dictionary._ |
+| property | `TextureDictionary` | _Gets the texture dictionary._ |
 #### Methods
 
 | :white_large_square: | prototype | description |

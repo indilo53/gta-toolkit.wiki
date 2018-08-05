@@ -20,14 +20,14 @@ public class TextureListWrapper_GTA5_pc : ITextureList
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` TextureListWrapper_GTA5_pc (IList< TextureDX11 > list)` | __
+| method | ` TextureListWrapper_GTA5_pc (IList< TextureDX11 > list)` | __
 #### Properties
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Count` | __ |
-| [[/images/property.jpg]] | `IsReadOnly` | __ |
-| [[/images/property.jpg]] | `this[int index]` | __ |
+| property | `Count` | __ |
+| property | `IsReadOnly` | __ |
+| property | `this[int index]` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

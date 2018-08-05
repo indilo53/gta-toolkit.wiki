@@ -21,11 +21,11 @@ public class MetaEnumXml
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
-| [[/images/property.jpg]] | `Entries` | __ |
-| [[/images/property.jpg]] | `Key` | __ |
-| [[/images/property.jpg]] | `KeyAsHex` | __ |
-| [[/images/property.jpg]] | `NameHash` | __ |
-| [[/images/property.jpg]] | `NameHashAsHex` | __ |
+| property | `Entries` | __ |
+| property | `Key` | __ |
+| property | `KeyAsHex` | __ |
+| property | `NameHash` | __ |
+| property | `NameHashAsHex` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

@@ -18,7 +18,7 @@ public class RebuildResourceFileHandler : IRebuildResourceFileHandler
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` RebuildResourceFileHandler (ResourceFileType fileType)` | __
+| method | ` RebuildResourceFileHandler (ResourceFileType fileType)` | __
 #### Properties
 
 | :white_large_square: | name | description |

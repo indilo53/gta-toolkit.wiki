@@ -18,7 +18,7 @@ public class MetaDataReader : DataReader
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
-| [[/images/method.jpg]] | ` MetaDataReader ()` | __
+| method | ` MetaDataReader ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
