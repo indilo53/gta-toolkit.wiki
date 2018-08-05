@@ -31,15 +31,15 @@ public class DrawableListWrapper_GTA5_pc : IDrawableList
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Add(IDrawable item)` | __ |
-| [[/images/method.jpg]] | `void Clear()` | __ |
-| [[/images/method.jpg]] | `bool Contains(IDrawable item)` | __ |
-| [[/images/method.jpg]] | `void CopyTo(IDrawable[] array, int arrayIndex)` | __ |
-| [[/images/method.jpg]] | `> GetEnumerator()` | __ |
-| [[/images/method.jpg]] | `int IndexOf(IDrawable item)` | __ |
-| [[/images/method.jpg]] | `void Insert(int index, IDrawable item)` | __ |
-| [[/images/method.jpg]] | `bool Remove(IDrawable item)` | __ |
-| [[/images/method.jpg]] | `void RemoveAt(int index)` | __ |
+| method | `void Add(IDrawable item)` | __ |
+| method | `void Clear()` | __ |
+| method | `bool Contains(IDrawable item)` | __ |
+| method | `void CopyTo(IDrawable[] array, int arrayIndex)` | __ |
+| method | `> GetEnumerator()` | __ |
+| method | `int IndexOf(IDrawable item)` | __ |
+| method | `void Insert(int index, IDrawable item)` | __ |
+| method | `bool Remove(IDrawable item)` | __ |
+| method | `void RemoveAt(int index)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

@@ -33,11 +33,11 @@ public class PartialStream
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Flush()` | _Clears all buffers for the stream._ |
-| [[/images/method.jpg]] | `int Read(byte[] buffer, int offset, int count)` | _Reads a sequence of bytes from the stream._ |
-| [[/images/method.jpg]] | `long Seek(long offset, SeekOrigin origin)` | _Sets the position within the stream._ |
-| [[/images/method.jpg]] | `void SetLength(long value)` | _Sets the length of the stream._ |
-| [[/images/method.jpg]] | `void Write(byte[] buffer, int offset, int count)` | _Writes a sequence of bytes to the stream._ |
+| method | `void Flush()` | _Clears all buffers for the stream._ |
+| method | `int Read(byte[] buffer, int offset, int count)` | _Reads a sequence of bytes from the stream._ |
+| method | `long Seek(long offset, SeekOrigin origin)` | _Sets the position within the stream._ |
+| method | `void SetLength(long value)` | _Sets the length of the stream._ |
+| method | `void Write(byte[] buffer, int offset, int count)` | _Writes a sequence of bytes to the stream._ |
 #### Events
 
 | :white_large_square: | name | description |

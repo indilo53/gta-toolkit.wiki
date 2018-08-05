@@ -25,10 +25,10 @@ public class PsoTypeBuilder
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `PsoEnumInfo GetEnumInfo(PsoFile meta, int structureKey)` | __ |
-| [[/images/method.jpg]] | `PsoElementIndexInfo GetStructureIndexInfo(PsoFile meta, int structureKey)` | __ |
-| [[/images/method.jpg]] | `PsoStructureInfo GetStructureInfo(PsoFile meta, int structureKey)` | __ |
-| [[/images/method.jpg]] | `IPsoValue Make(PsoFile pso, PsoStructureInfo structureInfo, PsoStructureEntryInfo entryInfo)` | __ |
+| method | `PsoEnumInfo GetEnumInfo(PsoFile meta, int structureKey)` | __ |
+| method | `PsoElementIndexInfo GetStructureIndexInfo(PsoFile meta, int structureKey)` | __ |
+| method | `PsoStructureInfo GetStructureInfo(PsoFile meta, int structureKey)` | __ |
+| method | `IPsoValue Make(PsoFile pso, PsoStructureInfo structureInfo, PsoStructureEntryInfo entryInfo)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

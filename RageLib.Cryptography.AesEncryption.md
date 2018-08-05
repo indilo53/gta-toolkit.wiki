@@ -30,10 +30,10 @@ public class AesEncryption : IEncryptionAlgorithm
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `[] Decrypt(byte[] data)` | _Decrypts data._ |
-| [[/images/method.jpg]] | `[] DecryptData(byte[] data, byte[] key, int rounds=1)` | _Decrypts data._ |
-| [[/images/method.jpg]] | `[] Encrypt(byte[] data)` | _Encrypts data._ |
-| [[/images/method.jpg]] | `[] EncryptData(byte[] data, byte[] key, int rounds=1)` | _Encrypts data._ |
+| method | `[] Decrypt(byte[] data)` | _Decrypts data._ |
+| method | `[] DecryptData(byte[] data, byte[] key, int rounds=1)` | _Decrypts data._ |
+| method | `[] Encrypt(byte[] data)` | _Encrypts data._ |
+| method | `[] EncryptData(byte[] data, byte[] key, int rounds=1)` | _Encrypts data._ |
 #### Events
 
 | :white_large_square: | name | description |

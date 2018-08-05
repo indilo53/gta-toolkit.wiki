@@ -25,8 +25,8 @@ public class HexConverter
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `string ToHex(int value)` | __ |
-| [[/images/method.jpg]] | `int ToUInt32(string value)` | __ |
+| method | `string ToHex(int value)` | __ |
+| method | `int ToUInt32(string value)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

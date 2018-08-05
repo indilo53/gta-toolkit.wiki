@@ -27,8 +27,8 @@ public class RebuildResourceFileHandler : IRebuildResourceFileHandler
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `bool CanRebuild(IArchiveResourceFile sourceFile)` | __ |
-| [[/images/method.jpg]] | `void Rebuild(IArchiveResourceFile sourceFile, IArchiveDirectory targetDirectory, RageArchiveEncryption7 encryption)` | __ |
+| method | `bool CanRebuild(IArchiveResourceFile sourceFile)` | __ |
+| method | `void Rebuild(IArchiveResourceFile sourceFile, IArchiveDirectory targetDirectory, RageArchiveEncryption7 encryption)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

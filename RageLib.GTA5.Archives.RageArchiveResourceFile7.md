@@ -34,8 +34,8 @@ public class RageArchiveResourceFile7 : IRageArchiveFileEntry7
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Read(DataReader reader)` | _Reads the resource file entry._ |
-| [[/images/method.jpg]] | `void Write(DataWriter writer)` | _Writes the resource file entry._ |
+| method | `void Read(DataReader reader)` | _Reads the resource file entry._ |
+| method | `void Write(DataWriter writer)` | _Writes the resource file entry._ |
 #### Events
 
 | :white_large_square: | name | description |

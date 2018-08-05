@@ -29,9 +29,9 @@ public class ResourcePointerList64 : ResourceSystemBlock
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `[] GetReferences()` | _Returns a list of data blocks that are referenced by this block._ |
-| [[/images/method.jpg]] | `void Read(ResourceDataReader reader, params object[] parameters)` | _Reads the data block._ |
-| [[/images/method.jpg]] | `void Write(ResourceDataWriter writer, params object[] parameters)` | _Writes the data block._ |
+| method | `[] GetReferences()` | _Returns a list of data blocks that are referenced by this block._ |
+| method | `void Read(ResourceDataReader reader, params object[] parameters)` | _Reads the data block._ |
+| method | `void Write(ResourceDataWriter writer, params object[] parameters)` | _Writes the data block._ |
 #### Events
 
 | :white_large_square: | name | description |

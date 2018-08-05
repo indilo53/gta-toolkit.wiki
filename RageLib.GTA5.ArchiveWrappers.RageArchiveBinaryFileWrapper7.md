@@ -34,11 +34,11 @@ public class RageArchiveBinaryFileWrapper7 : IArchiveBinaryFile
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Export(string fileName)` | _Exports a binary file._ |
-| [[/images/method.jpg]] | `void Export(Stream stream)` | _Exports a binary file._ |
-| [[/images/method.jpg]] | `Stream GetStream()` | _Gets the stream that respresents the possibly compressed content of the file._ |
-| [[/images/method.jpg]] | `void Import(string fileName)` | _Imports a binary file._ |
-| [[/images/method.jpg]] | `void Import(Stream stream)` | _Imports a binary file._ |
+| method | `void Export(string fileName)` | _Exports a binary file._ |
+| method | `void Export(Stream stream)` | _Exports a binary file._ |
+| method | `Stream GetStream()` | _Gets the stream that respresents the possibly compressed content of the file._ |
+| method | `void Import(string fileName)` | _Imports a binary file._ |
+| method | `void Import(Stream stream)` | _Imports a binary file._ |
 #### Events
 
 | :white_large_square: | name | description |

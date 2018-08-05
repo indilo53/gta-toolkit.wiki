@@ -33,9 +33,9 @@ public class MetaDataWriter : DataWriter
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void CreateBlockByNameHash(int nameHash)` | __ |
-| [[/images/method.jpg]] | `void SelectBlockByIndex(int index)` | __ |
-| [[/images/method.jpg]] | `void SelectBlockByNameHash(int nameHash)` | __ |
+| method | `void CreateBlockByNameHash(int nameHash)` | __ |
+| method | `void SelectBlockByIndex(int index)` | __ |
+| method | `void SelectBlockByNameHash(int nameHash)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

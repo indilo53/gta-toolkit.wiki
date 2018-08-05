@@ -25,7 +25,7 @@ public class Jenkins
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `uint Hash(string key)` | __ |
+| method | `uint Hash(string key)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

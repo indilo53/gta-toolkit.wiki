@@ -25,8 +25,8 @@ public class RbfXmlExporter
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Export(RbfStructure value, string xmlFileName)` | __ |
-| [[/images/method.jpg]] | `void Export(RbfStructure value, Stream xmlFileStream)` | __ |
+| method | `void Export(RbfStructure value, string xmlFileName)` | __ |
+| method | `void Export(RbfStructure value, Stream xmlFileStream)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

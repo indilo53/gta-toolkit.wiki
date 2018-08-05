@@ -32,17 +32,17 @@ public class DataWriter
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Write(byte value)` | _Writes a byte._ |
-| [[/images/method.jpg]] | `void Write(byte[] value)` | _Writes a sequence of bytes._ |
-| [[/images/method.jpg]] | `void Write(short value)` | _Writes a signed 16-bit value._ |
-| [[/images/method.jpg]] | `void Write(int value)` | _Writes a signed 32-bit value._ |
-| [[/images/method.jpg]] | `void Write(long value)` | _Writes a signed 64-bit value._ |
-| [[/images/method.jpg]] | `void Write(ushort value)` | _Writes an unsigned 16-bit value._ |
-| [[/images/method.jpg]] | `void Write(uint value)` | _Writes an unsigned 32-bit value._ |
-| [[/images/method.jpg]] | `void Write(ulong value)` | _Writes an unsigned 64-bit value._ |
-| [[/images/method.jpg]] | `void Write(float value)` | _Writes a single precision floating point value._ |
-| [[/images/method.jpg]] | `void Write(double value)` | _Writes a double precision floating point value._ |
-| [[/images/method.jpg]] | `void Write(string value)` | _Writes a string._ |
+| method | `void Write(byte value)` | _Writes a byte._ |
+| method | `void Write(byte[] value)` | _Writes a sequence of bytes._ |
+| method | `void Write(short value)` | _Writes a signed 16-bit value._ |
+| method | `void Write(int value)` | _Writes a signed 32-bit value._ |
+| method | `void Write(long value)` | _Writes a signed 64-bit value._ |
+| method | `void Write(ushort value)` | _Writes an unsigned 16-bit value._ |
+| method | `void Write(uint value)` | _Writes an unsigned 32-bit value._ |
+| method | `void Write(ulong value)` | _Writes an unsigned 64-bit value._ |
+| method | `void Write(float value)` | _Writes a single precision floating point value._ |
+| method | `void Write(double value)` | _Writes a double precision floating point value._ |
+| method | `void Write(string value)` | _Writes a string._ |
 #### Events
 
 | :white_large_square: | name | description |

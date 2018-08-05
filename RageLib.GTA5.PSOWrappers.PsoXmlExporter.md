@@ -27,9 +27,9 @@ public class PsoXmlExporter
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `string ByteArrayToString(byte[] b)` | __ |
-| [[/images/method.jpg]] | `void Export(IPsoValue value, string xmlFileName)` | __ |
-| [[/images/method.jpg]] | `void Export(IPsoValue value, Stream xmlFileStream)` | __ |
+| method | `string ByteArrayToString(byte[] b)` | __ |
+| method | `void Export(IPsoValue value, string xmlFileName)` | __ |
+| method | `void Export(IPsoValue value, Stream xmlFileStream)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

@@ -29,7 +29,7 @@ public class FragTypeWrapper_GTA5_pc : IFragType
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void UpdateClass()` | __ |
+| method | `void UpdateClass()` | __ |
 #### Events
 
 | :white_large_square: | name | description |

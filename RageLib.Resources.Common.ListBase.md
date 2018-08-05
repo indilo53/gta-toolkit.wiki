@@ -33,15 +33,15 @@ public class ListBase : ResourceSystemBlock
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Add(T item)` | __ |
-| [[/images/method.jpg]] | `void Clear()` | __ |
-| [[/images/method.jpg]] | `bool Contains(T item)` | __ |
-| [[/images/method.jpg]] | `void CopyTo(T[] array, int arrayIndex)` | __ |
-| [[/images/method.jpg]] | `> GetEnumerator()` | __ |
-| [[/images/method.jpg]] | `int IndexOf(T item)` | __ |
-| [[/images/method.jpg]] | `void Insert(int index, T item)` | __ |
-| [[/images/method.jpg]] | `bool Remove(T item)` | __ |
-| [[/images/method.jpg]] | `void RemoveAt(int index)` | __ |
+| method | `void Add(T item)` | __ |
+| method | `void Clear()` | __ |
+| method | `bool Contains(T item)` | __ |
+| method | `void CopyTo(T[] array, int arrayIndex)` | __ |
+| method | `> GetEnumerator()` | __ |
+| method | `int IndexOf(T item)` | __ |
+| method | `void Insert(int index, T item)` | __ |
+| method | `bool Remove(T item)` | __ |
+| method | `void RemoveAt(int index)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

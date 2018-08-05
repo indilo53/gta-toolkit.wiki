@@ -36,13 +36,13 @@ public class TextureWrapper_GTA5_pc : ITexture
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Encode(byte[] data, TextureFormat format)` | __ |
-| [[/images/method.jpg]] | `[] GetTextureData(int mipMapLevel)` | _Gets the texture data of the specified mipMapLevel._ |
-| [[/images/method.jpg]] | `[] GetTextureData()` | _Gets the texture data._ |
-| [[/images/method.jpg]] | `void Reset(int width, int height, int mipMapLevels, int stride, TextureFormat format)` | _Resets all the data of the texture._ |
-| [[/images/method.jpg]] | `void SetTextureData(byte[] data, int mipMapLevel)` | _Sets the texture data of the specified mipMapLevel._ |
-| [[/images/method.jpg]] | `void SetTextureData(byte[] data)` | _Sets the texture data._ |
-| [[/images/method.jpg]] | `void UpdateClass()` | __ |
+| method | `void Encode(byte[] data, TextureFormat format)` | __ |
+| method | `[] GetTextureData(int mipMapLevel)` | _Gets the texture data of the specified mipMapLevel._ |
+| method | `[] GetTextureData()` | _Gets the texture data._ |
+| method | `void Reset(int width, int height, int mipMapLevels, int stride, TextureFormat format)` | _Resets all the data of the texture._ |
+| method | `void SetTextureData(byte[] data, int mipMapLevel)` | _Sets the texture data of the specified mipMapLevel._ |
+| method | `void SetTextureData(byte[] data)` | _Sets the texture data._ |
+| method | `void UpdateClass()` | __ |
 #### Events
 
 | :white_large_square: | name | description |

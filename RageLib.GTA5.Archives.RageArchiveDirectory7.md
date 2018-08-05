@@ -31,8 +31,8 @@ public class RageArchiveDirectory7 : IRageArchiveEntry7
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Read(DataReader reader)` | _Reads the directory entry._ |
-| [[/images/method.jpg]] | `void Write(DataWriter writer)` | _Writes the directory entry._ |
+| method | `void Read(DataReader reader)` | _Reads the directory entry._ |
+| method | `void Write(DataWriter writer)` | _Writes the directory entry._ |
 #### Events
 
 | :white_large_square: | name | description |

@@ -25,7 +25,7 @@ public class TextureHelper
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `[] GetRgbaImage(ITexture model, int mipMapLevel=0)` | __ |
+| method | `[] GetRgbaImage(ITexture model, int mipMapLevel=0)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

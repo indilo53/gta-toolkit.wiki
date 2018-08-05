@@ -26,15 +26,15 @@ public class MetaXmlImporter
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `[] ByteFromString(string str)` | __ |
-| [[/images/method.jpg]] | `MetaStructureXml FindAndCheckStructure(XmlNode node)` | __ |
-| [[/images/method.jpg]] | `MetaStructureXml FindAndCheckStructure(int h, XmlNode node)` | __ |
-| [[/images/method.jpg]] | `int GetHashForEnumName(string hashName)` | __ |
-| [[/images/method.jpg]] | `int GetHashForFlagName(string hashName)` | __ |
-| [[/images/method.jpg]] | `int GetHashForName(string hashName)` | __ |
-| [[/images/method.jpg]] | `MetaStructure Import(string xmlFileName)` | __ |
-| [[/images/method.jpg]] | `MetaStructure Import(Stream xmlFileStream)` | __ |
-| [[/images/method.jpg]] | `MetaStructure ParseStructure(XmlNode node, MetaStructureXml info)` | __ |
+| method | `[] ByteFromString(string str)` | __ |
+| method | `MetaStructureXml FindAndCheckStructure(XmlNode node)` | __ |
+| method | `MetaStructureXml FindAndCheckStructure(int h, XmlNode node)` | __ |
+| method | `int GetHashForEnumName(string hashName)` | __ |
+| method | `int GetHashForFlagName(string hashName)` | __ |
+| method | `int GetHashForName(string hashName)` | __ |
+| method | `MetaStructure Import(string xmlFileName)` | __ |
+| method | `MetaStructure Import(Stream xmlFileStream)` | __ |
+| method | `MetaStructure ParseStructure(XmlNode node, MetaStructureXml info)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

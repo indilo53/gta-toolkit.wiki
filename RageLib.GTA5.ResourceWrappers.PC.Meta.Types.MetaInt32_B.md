@@ -29,8 +29,8 @@ public class MetaInt32_B : IMetaValue
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Read(DataReader reader)` | __ |
-| [[/images/method.jpg]] | `void Write(DataWriter writer)` | __ |
+| method | `void Read(DataReader reader)` | __ |
+| method | `void Write(DataWriter writer)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

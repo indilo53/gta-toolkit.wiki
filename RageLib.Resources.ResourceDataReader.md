@@ -30,8 +30,8 @@ public class ResourceDataReader : DataReader
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `T ReadBlock< T >(params object[] parameters)` | _Reads a block._ |
-| [[/images/method.jpg]] | `T ReadBlockAt< T >(ulong position, params object[] parameters)` | _Reads a block at a specified position._ |
+| method | `T ReadBlock< T >(params object[] parameters)` | _Reads a block._ |
+| method | `T ReadBlockAt< T >(ulong position, params object[] parameters)` | _Reads a block at a specified position._ |
 #### Events
 
 | :white_large_square: | name | description |

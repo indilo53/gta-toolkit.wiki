@@ -25,10 +25,10 @@ public class CryptoIO
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `[][] ReadNgKeys(string fileName)` | __ |
-| [[/images/method.jpg]] | `[][][] ReadNgTables(string fileName)` | __ |
-| [[/images/method.jpg]] | `void WriteNgKeys(string fileName, byte[][] keys)` | __ |
-| [[/images/method.jpg]] | `void WriteNgTables(string fileName, uint[][][] tableData)` | __ |
+| method | `[][] ReadNgKeys(string fileName)` | __ |
+| method | `[][][] ReadNgTables(string fileName)` | __ |
+| method | `void WriteNgKeys(string fileName, byte[][] keys)` | __ |
+| method | `void WriteNgTables(string fileName, uint[][][] tableData)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

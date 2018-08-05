@@ -25,13 +25,13 @@ public class MetaUtilities
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `> GetAllHashesFromMetas(string gameDirectoryName)` | __ |
-| [[/images/method.jpg]] | `> GetAllHashesFromPsoMetas(string gameDirectoryName)` | __ |
-| [[/images/method.jpg]] | `> GetAllHashesFromResourceMetas(string gameDirectoryName)` | __ |
-| [[/images/method.jpg]] | `> GetAllStringsFromAllXmls(string gameDirectoryName)` | __ |
-| [[/images/method.jpg]] | `> GetAllStringsFromXml(string xmlFileName)` | __ |
-| [[/images/method.jpg]] | `> GetAllStringsFromXml(Stream xmlFileStream)` | __ |
-| [[/images/method.jpg]] | `> GetAllStringsThatMatchAHash(IEnumerable< string > listOfStrings, ISet< int > listOfHashes)` | __ |
+| method | `> GetAllHashesFromMetas(string gameDirectoryName)` | __ |
+| method | `> GetAllHashesFromPsoMetas(string gameDirectoryName)` | __ |
+| method | `> GetAllHashesFromResourceMetas(string gameDirectoryName)` | __ |
+| method | `> GetAllStringsFromAllXmls(string gameDirectoryName)` | __ |
+| method | `> GetAllStringsFromXml(string xmlFileName)` | __ |
+| method | `> GetAllStringsFromXml(Stream xmlFileStream)` | __ |
+| method | `> GetAllStringsThatMatchAHash(IEnumerable< string > listOfStrings, ISet< int > listOfHashes)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

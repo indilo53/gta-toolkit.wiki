@@ -25,9 +25,9 @@ public class FileUtilities
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `> GetAllFileNames(string gameDirectoryName)` | __ |
-| [[/images/method.jpg]] | `> GetAllFileNamesWithoutExtension(string gameDirectoryName)` | __ |
-| [[/images/method.jpg]] | `string RemoveExtension(string fileName)` | __ |
+| method | `> GetAllFileNames(string gameDirectoryName)` | __ |
+| method | `> GetAllFileNamesWithoutExtension(string gameDirectoryName)` | __ |
+| method | `string RemoveExtension(string fileName)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

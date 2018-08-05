@@ -30,7 +30,7 @@ public class ResourceDataWriter : DataWriter
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void WriteBlock(IResourceBlock value)` | _Writes a block._ |
+| method | `void WriteBlock(IResourceBlock value)` | _Writes a block._ |
 #### Events
 
 | :white_large_square: | name | description |

@@ -25,9 +25,9 @@ public class MetaWriter
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `MetaFile Build(IMetaValue value)` | __ |
-| [[/images/method.jpg]] | `void Write(IMetaValue value, string fileName)` | __ |
-| [[/images/method.jpg]] | `void Write(IMetaValue value, Stream fileStream)` | __ |
+| method | `MetaFile Build(IMetaValue value)` | __ |
+| method | `void Write(IMetaValue value, string fileName)` | __ |
+| method | `void Write(IMetaValue value, Stream fileStream)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

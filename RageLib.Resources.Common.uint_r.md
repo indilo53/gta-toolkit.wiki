@@ -31,10 +31,10 @@ public class uint_r : ResourceSystemBlock
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `static operator uint(uint_r value)` | __ |
-| [[/images/method.jpg]] | `static operator uint_r(uint value)` | __ |
-| [[/images/method.jpg]] | `void Read(ResourceDataReader reader, params object[] parameters)` | _Reads the data block._ |
-| [[/images/method.jpg]] | `void Write(ResourceDataWriter writer, params object[] parameters)` | _Writes the data block._ |
+| method | `static operator uint(uint_r value)` | __ |
+| method | `static operator uint_r(uint value)` | __ |
+| method | `void Read(ResourceDataReader reader, params object[] parameters)` | _Reads the data block._ |
+| method | `void Write(ResourceDataWriter writer, params object[] parameters)` | _Writes the data block._ |
 #### Events
 
 | :white_large_square: | name | description |

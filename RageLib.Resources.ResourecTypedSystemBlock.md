@@ -28,7 +28,7 @@ public class ResourecTypedSystemBlock : ResourceSystemBlock, IResourceXXSystemBl
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `IResourceSystemBlock GetType(ResourceDataReader reader, params object[] parameters)` | __ |
+| method | `IResourceSystemBlock GetType(ResourceDataReader reader, params object[] parameters)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

@@ -28,11 +28,11 @@ public class GTA5Crypto : IEncryptionAlgorithm
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `[] Decrypt(byte[] data)` | _Decrypts data._ |
-| [[/images/method.jpg]] | `[] Decrypt(byte[] data, byte[] key)` | _Decrypts data._ |
-| [[/images/method.jpg]] | `[] DecryptBlock(byte[] data, uint[] key)` | __ |
-| [[/images/method.jpg]] | `[] DecryptRoundA(byte[] data, uint[] key, uint[][] table)` | __ |
-| [[/images/method.jpg]] | `[] DecryptRoundB(byte[] data, uint[] key, uint[][] table)` | __ |
+| method | `[] Decrypt(byte[] data)` | _Decrypts data._ |
+| method | `[] Decrypt(byte[] data, byte[] key)` | _Decrypts data._ |
+| method | `[] DecryptBlock(byte[] data, uint[] key)` | __ |
+| method | `[] DecryptRoundA(byte[] data, uint[] key, uint[][] table)` | __ |
+| method | `[] DecryptRoundB(byte[] data, uint[] key, uint[][] table)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

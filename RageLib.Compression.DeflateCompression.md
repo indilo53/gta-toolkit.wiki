@@ -27,10 +27,10 @@ public class DeflateCompression : ICompressionAlgorithm
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `[] Compress(byte[] data)` | _Compresses data._ |
-| [[/images/method.jpg]] | `[] CompressData(byte[] data)` | _Compresses data._ |
-| [[/images/method.jpg]] | `[] Decompress(byte[] data, int decompressedLength)` | _Decompresses data._ |
-| [[/images/method.jpg]] | `[] DecompressData(byte[] data, int decompressedLength)` | _Decompresses data._ |
+| method | `[] Compress(byte[] data)` | _Compresses data._ |
+| method | `[] CompressData(byte[] data)` | _Compresses data._ |
+| method | `[] Decompress(byte[] data, int decompressedLength)` | _Decompresses data._ |
+| method | `[] DecompressData(byte[] data, int decompressedLength)` | _Decompresses data._ |
 #### Events
 
 | :white_large_square: | name | description |

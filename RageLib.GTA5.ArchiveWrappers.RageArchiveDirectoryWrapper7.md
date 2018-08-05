@@ -28,16 +28,16 @@ public class RageArchiveDirectoryWrapper7 : IArchiveDirectory
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `IArchiveBinaryFile CreateBinaryFile()` | _Creates a new binary file inside this directory._ |
-| [[/images/method.jpg]] | `IArchiveDirectory CreateDirectory()` | _Creates a new directory inside this directory._ |
-| [[/images/method.jpg]] | `IArchiveResourceFile CreateResourceFile()` | _Creates a new resource file inside this directory._ |
-| [[/images/method.jpg]] | `void DeleteDirectory(IArchiveDirectory directory)` | _Deletes an existing directory inside this directory._ |
-| [[/images/method.jpg]] | `void DeleteFile(IArchiveFile file)` | _Deletes an existing file inside this directory._ |
-| [[/images/method.jpg]] | `void Dispose()` | __ |
-| [[/images/method.jpg]] | `[] GetDirectories()` | _Returns a directory list from the current directory._ |
-| [[/images/method.jpg]] | `IArchiveDirectory GetDirectory(string name)` | _Returns a directory from the current directory._ |
-| [[/images/method.jpg]] | `IArchiveFile GetFile(string name)` | _Returns a file from the current directory._ |
-| [[/images/method.jpg]] | `[] GetFiles()` | _Returns a file list from the current directory._ |
+| method | `IArchiveBinaryFile CreateBinaryFile()` | _Creates a new binary file inside this directory._ |
+| method | `IArchiveDirectory CreateDirectory()` | _Creates a new directory inside this directory._ |
+| method | `IArchiveResourceFile CreateResourceFile()` | _Creates a new resource file inside this directory._ |
+| method | `void DeleteDirectory(IArchiveDirectory directory)` | _Deletes an existing directory inside this directory._ |
+| method | `void DeleteFile(IArchiveFile file)` | _Deletes an existing file inside this directory._ |
+| method | `void Dispose()` | __ |
+| method | `[] GetDirectories()` | _Returns a directory list from the current directory._ |
+| method | `IArchiveDirectory GetDirectory(string name)` | _Returns a directory from the current directory._ |
+| method | `IArchiveFile GetFile(string name)` | _Returns a file from the current directory._ |
+| method | `[] GetFiles()` | _Returns a file list from the current directory._ |
 #### Events
 
 | :white_large_square: | name | description |

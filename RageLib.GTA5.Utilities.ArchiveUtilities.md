@@ -25,9 +25,9 @@ public class ArchiveUtilities
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void ForEachBinaryFile(string gameDirectoryName, ProcessBinaryFileDelegate processDelegate)` | __ |
-| [[/images/method.jpg]] | `void ForEachFile(string gameDirectoryName, ProcessFileDelegate processDelegate)` | __ |
-| [[/images/method.jpg]] | `void ForEachResourceFile(string gameDirectoryName, ProcessResourceFileDelegate processDelegate)` | __ |
+| method | `void ForEachBinaryFile(string gameDirectoryName, ProcessBinaryFileDelegate processDelegate)` | __ |
+| method | `void ForEachFile(string gameDirectoryName, ProcessFileDelegate processDelegate)` | __ |
+| method | `void ForEachResourceFile(string gameDirectoryName, ProcessResourceFileDelegate processDelegate)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

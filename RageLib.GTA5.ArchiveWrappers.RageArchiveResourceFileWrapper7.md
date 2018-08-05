@@ -30,10 +30,10 @@ public class RageArchiveResourceFileWrapper7 : IArchiveResourceFile
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Export(string fileName)` | _Exports a resource file._ |
-| [[/images/method.jpg]] | `void Export(Stream stream)` | _Exports a resource file._ |
-| [[/images/method.jpg]] | `void Import(string fileName)` | _Imports a resource file._ |
-| [[/images/method.jpg]] | `void Import(Stream stream)` | _Imports a resource file._ |
+| method | `void Export(string fileName)` | _Exports a resource file._ |
+| method | `void Export(Stream stream)` | _Exports a resource file._ |
+| method | `void Import(string fileName)` | _Imports a resource file._ |
+| method | `void Import(Stream stream)` | _Imports a resource file._ |
 #### Events
 
 | :white_large_square: | name | description |

@@ -25,9 +25,9 @@ public class PsoReader
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `IPsoValue Parse(PsoFile meta)` | __ |
-| [[/images/method.jpg]] | `IPsoValue Read(string fileName)` | __ |
-| [[/images/method.jpg]] | `IPsoValue Read(Stream fileStream)` | __ |
+| method | `IPsoValue Parse(PsoFile meta)` | __ |
+| method | `IPsoValue Read(string fileName)` | __ |
+| method | `IPsoValue Read(Stream fileStream)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

@@ -30,14 +30,14 @@ public class RageArchiveWrapper7 : IArchive
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `RageArchiveWrapper7 Create(string fileName)` | __ |
-| [[/images/method.jpg]] | `RageArchiveWrapper7 Create(Stream stream, string fileName, bool leaveOpen=false)` | __ |
-| [[/images/method.jpg]] | `void Dispose()` | _Releases all resources used by the archive._ |
-| [[/images/method.jpg]] | `void Flush()` | _Clears all buffers for this archive and causes any buffered data to be written to the underlying device._ |
-| [[/images/method.jpg]] | `RageArchiveWrapper7 Open(string fileName)` | __ |
-| [[/images/method.jpg]] | `RageArchiveWrapper7 Open(Stream stream, string fileName, bool leaveOpen=false)` | __ |
-| [[/images/method.jpg]] | `void RequestBytes(RageArchiveBinaryFile7 file_, long newLength)` | __ |
-| [[/images/method.jpg]] | `void RequestBytesRES(RageArchiveResourceFile7 file_, long newLength)` | __ |
+| method | `RageArchiveWrapper7 Create(string fileName)` | __ |
+| method | `RageArchiveWrapper7 Create(Stream stream, string fileName, bool leaveOpen=false)` | __ |
+| method | `void Dispose()` | _Releases all resources used by the archive._ |
+| method | `void Flush()` | _Clears all buffers for this archive and causes any buffered data to be written to the underlying device._ |
+| method | `RageArchiveWrapper7 Open(string fileName)` | __ |
+| method | `RageArchiveWrapper7 Open(Stream stream, string fileName, bool leaveOpen=false)` | __ |
+| method | `void RequestBytes(RageArchiveBinaryFile7 file_, long newLength)` | __ |
+| method | `void RequestBytesRES(RageArchiveResourceFile7 file_, long newLength)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

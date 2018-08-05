@@ -25,8 +25,8 @@ public class GameRebuilder
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Rebuild(string sourceGameDirectoryName, string destinationGameDirectoryName)` | __ |
-| [[/images/method.jpg]] | `void RebuildParallel(string sourceGameDirectoryName, string destinationGameDirectoryName)` | __ |
+| method | `void Rebuild(string sourceGameDirectoryName, string destinationGameDirectoryName)` | __ |
+| method | `void RebuildParallel(string sourceGameDirectoryName, string destinationGameDirectoryName)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

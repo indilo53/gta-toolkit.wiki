@@ -25,7 +25,7 @@ public class TestDataset
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `MetaStructure MakeDataset()` | __ |
+| method | `MetaStructure MakeDataset()` | __ |
 #### Events
 
 | :white_large_square: | name | description |

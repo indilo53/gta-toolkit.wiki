@@ -31,7 +31,7 @@ public class PsoDataReader : DataReader
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void SetSectionIndex(int index)` | __ |
+| method | `void SetSectionIndex(int index)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

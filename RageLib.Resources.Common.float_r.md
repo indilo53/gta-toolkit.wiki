@@ -30,10 +30,10 @@ public class float_r : ResourceSystemBlock
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `static operator float(float_r value)` | __ |
-| [[/images/method.jpg]] | `static operator float_r(float value)` | __ |
-| [[/images/method.jpg]] | `void Read(ResourceDataReader reader, params object[] parameters)` | _Reads the data block._ |
-| [[/images/method.jpg]] | `void Write(ResourceDataWriter writer, params object[] parameters)` | _Writes the data block._ |
+| method | `static operator float(float_r value)` | __ |
+| method | `static operator float_r(float value)` | __ |
+| method | `void Read(ResourceDataReader reader, params object[] parameters)` | _Reads the data block._ |
+| method | `void Write(ResourceDataWriter writer, params object[] parameters)` | _Writes the data block._ |
 #### Events
 
 | :white_large_square: | name | description |

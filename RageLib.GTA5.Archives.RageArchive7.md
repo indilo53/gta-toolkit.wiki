@@ -31,9 +31,9 @@ public class RageArchive7
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Dispose()` | _Releases all resources used by the archive._ |
-| [[/images/method.jpg]] | `void ReadHeader(byte[] aesKey=null, byte[] ngKey=null)` | _Reads the archive header._ |
-| [[/images/method.jpg]] | `void WriteHeader(byte[] aesKey=null, byte[] ngKey=null)` | _Writes the archive header._ |
+| method | `void Dispose()` | _Releases all resources used by the archive._ |
+| method | `void ReadHeader(byte[] aesKey=null, byte[] ngKey=null)` | _Reads the archive header._ |
+| method | `void WriteHeader(byte[] aesKey=null, byte[] ngKey=null)` | _Writes the archive header._ |
 #### Events
 
 | :white_large_square: | name | description |

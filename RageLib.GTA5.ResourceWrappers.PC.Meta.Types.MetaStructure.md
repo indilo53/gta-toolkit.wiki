@@ -28,10 +28,10 @@ public class MetaStructure : IMetaValue
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `EnumInfo GetEnumInfo(MetaFile meta, int structureKey)` | __ |
-| [[/images/method.jpg]] | `StructureInfo GetStructureInfo(MetaFile meta, int structureKey)` | __ |
-| [[/images/method.jpg]] | `void Read(DataReader reader)` | __ |
-| [[/images/method.jpg]] | `void Write(DataWriter writer)` | __ |
+| method | `EnumInfo GetEnumInfo(MetaFile meta, int structureKey)` | __ |
+| method | `StructureInfo GetStructureInfo(MetaFile meta, int structureKey)` | __ |
+| method | `void Read(DataReader reader)` | __ |
+| method | `void Write(DataWriter writer)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

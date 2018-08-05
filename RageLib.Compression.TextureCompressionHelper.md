@@ -25,18 +25,18 @@ public class TextureCompressionHelper
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `[] CompressBC1(byte[] data, int width, int height)` | __ |
-| [[/images/method.jpg]] | `[] CompressBC2(byte[] data, int width, int height)` | __ |
-| [[/images/method.jpg]] | `[] CompressBC3(byte[] data, int width, int height)` | __ |
-| [[/images/method.jpg]] | `[] CompressBC4(byte[] data, int width, int height)` | __ |
-| [[/images/method.jpg]] | `[] CompressBC5(byte[] data, int width, int height)` | __ |
-| [[/images/method.jpg]] | `[] CompressBC7(byte[] data, int width, int height)` | __ |
-| [[/images/method.jpg]] | `[] DecompressBC1(byte[] data, int width, int height)` | __ |
-| [[/images/method.jpg]] | `[] DecompressBC2(byte[] data, int width, int height)` | __ |
-| [[/images/method.jpg]] | `[] DecompressBC3(byte[] data, int width, int height)` | __ |
-| [[/images/method.jpg]] | `[] DecompressBC4(byte[] data, int width, int height)` | __ |
-| [[/images/method.jpg]] | `[] DecompressBC5(byte[] data, int width, int height)` | __ |
-| [[/images/method.jpg]] | `[] DecompressBC7(byte[] data, int width, int height)` | __ |
+| method | `[] CompressBC1(byte[] data, int width, int height)` | __ |
+| method | `[] CompressBC2(byte[] data, int width, int height)` | __ |
+| method | `[] CompressBC3(byte[] data, int width, int height)` | __ |
+| method | `[] CompressBC4(byte[] data, int width, int height)` | __ |
+| method | `[] CompressBC5(byte[] data, int width, int height)` | __ |
+| method | `[] CompressBC7(byte[] data, int width, int height)` | __ |
+| method | `[] DecompressBC1(byte[] data, int width, int height)` | __ |
+| method | `[] DecompressBC2(byte[] data, int width, int height)` | __ |
+| method | `[] DecompressBC3(byte[] data, int width, int height)` | __ |
+| method | `[] DecompressBC4(byte[] data, int width, int height)` | __ |
+| method | `[] DecompressBC5(byte[] data, int width, int height)` | __ |
+| method | `[] DecompressBC7(byte[] data, int width, int height)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

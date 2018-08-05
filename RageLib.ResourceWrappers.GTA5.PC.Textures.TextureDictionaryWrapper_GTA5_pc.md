@@ -30,8 +30,8 @@ public class TextureDictionaryWrapper_GTA5_pc : ITextureDictionary
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `TextureDictionary GetObject()` | __ |
-| [[/images/method.jpg]] | `void UpdateClass()` | __ |
+| method | `TextureDictionary GetObject()` | __ |
+| method | `void UpdateClass()` | __ |
 #### Events
 
 | :white_large_square: | name | description |

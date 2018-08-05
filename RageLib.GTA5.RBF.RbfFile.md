@@ -25,8 +25,8 @@ public class RbfFile
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `RbfStructure Load(string fileName)` | __ |
-| [[/images/method.jpg]] | `RbfStructure Load(Stream stream)` | __ |
+| method | `RbfStructure Load(string fileName)` | __ |
+| method | `RbfStructure Load(Stream stream)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

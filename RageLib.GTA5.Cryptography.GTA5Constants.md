@@ -25,9 +25,9 @@ public class GTA5Constants
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Generate(byte[] exeData)` | __ |
-| [[/images/method.jpg]] | `void LoadFromPath(string path)` | __ |
-| [[/images/method.jpg]] | `void SaveToPath(string path)` | __ |
+| method | `void Generate(byte[] exeData)` | __ |
+| method | `void LoadFromPath(string path)` | __ |
+| method | `void SaveToPath(string path)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

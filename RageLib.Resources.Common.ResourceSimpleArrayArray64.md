@@ -29,10 +29,10 @@ public class ResourceSimpleArrayArray64
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `[] GetParts()` | __ |
-| [[/images/method.jpg]] | `[] GetReferences()` | __ |
-| [[/images/method.jpg]] | `void Read(ResourceDataReader reader, params object[] parameters)` | _Reads the data block._ |
-| [[/images/method.jpg]] | `void Write(ResourceDataWriter writer, params object[] parameters)` | _Writes the data block._ |
+| method | `[] GetParts()` | __ |
+| method | `[] GetReferences()` | __ |
+| method | `void Read(ResourceDataReader reader, params object[] parameters)` | _Reads the data block._ |
+| method | `void Write(ResourceDataWriter writer, params object[] parameters)` | _Writes the data block._ |
 #### Events
 
 | :white_large_square: | name | description |

@@ -25,7 +25,7 @@ public class GTA5Hash
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `uint CalculateHash(string text)` | __ |
+| method | `uint CalculateHash(string text)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

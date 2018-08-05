@@ -25,11 +25,11 @@ public class MetaReader
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `StructureInfo GetInfo(MetaFile meta, int structureKey)` | __ |
-| [[/images/method.jpg]] | `int GetSize(MetaFile meta, int typeKey)` | __ |
-| [[/images/method.jpg]] | `IMetaValue Parse(MetaFile meta)` | __ |
-| [[/images/method.jpg]] | `IMetaValue Read(string fileName)` | __ |
-| [[/images/method.jpg]] | `IMetaValue Read(Stream fileStream)` | __ |
+| method | `StructureInfo GetInfo(MetaFile meta, int structureKey)` | __ |
+| method | `int GetSize(MetaFile meta, int typeKey)` | __ |
+| method | `IMetaValue Parse(MetaFile meta)` | __ |
+| method | `IMetaValue Read(string fileName)` | __ |
+| method | `IMetaValue Read(Stream fileStream)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

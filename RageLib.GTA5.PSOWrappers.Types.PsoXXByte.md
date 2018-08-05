@@ -28,8 +28,8 @@ public class PsoXXByte : IPsoValue
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `void Read(PsoDataReader reader)` | __ |
-| [[/images/method.jpg]] | `void Write(DataWriter writer)` | __ |
+| method | `void Read(PsoDataReader reader)` | __ |
+| method | `void Write(DataWriter writer)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

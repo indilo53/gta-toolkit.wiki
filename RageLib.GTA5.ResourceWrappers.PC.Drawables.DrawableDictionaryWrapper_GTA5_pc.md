@@ -28,7 +28,7 @@ public class DrawableDictionaryWrapper_GTA5_pc : IDrawableDictionary
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| [[/images/method.jpg]] | `uint GetHash(int index)` | __ |
+| method | `uint GetHash(int index)` | __ |
 #### Events
 
 | :white_large_square: | name | description |
