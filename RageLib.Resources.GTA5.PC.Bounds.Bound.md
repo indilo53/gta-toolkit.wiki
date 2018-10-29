@@ -33,6 +33,8 @@ public class Bound : FileBase64_GTA5_pc, IResourceXXSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
+| property | `PedDensity` | __ |
+| property | `RoomId` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

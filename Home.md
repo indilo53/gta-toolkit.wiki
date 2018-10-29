@@ -1,3 +1,11 @@
+## `GenerateMetaEnumsAndStructs` namespace
+
+| class | description |
+| --- | --- |
+| [`EnumInfoComparer`](GenerateMetaEnumsAndStructs.EnumInfoComparer) | __ |
+| [`Program`](GenerateMetaEnumsAndStructs.Program) | __ |
+| [`Resource`](GenerateMetaEnumsAndStructs.Resource) | _Une classe de ressource fortement typée destinée, entre autres, à la consultation des chaînes localisées._ |
+| [`StructureInfoComparer`](GenerateMetaEnumsAndStructs.StructureInfoComparer) | __ |
 ## `RageLib.Archives` namespace
 
 | class | description |
@@ -120,6 +128,8 @@
 
 | class | description |
 | --- | --- |
+| [`PsoCHKSSection`](RageLib.GTA5.PSO.PsoCHKSSection) | __ |
+| [`PsoClass`](RageLib.GTA5.PSO.PsoClass) | __ |
 | [`PsoDataMappingEntry`](RageLib.GTA5.PSO.PsoDataMappingEntry) | __ |
 | [`PsoDataMappingSection`](RageLib.GTA5.PSO.PsoDataMappingSection) | __ |
 | [`PsoDataSection`](RageLib.GTA5.PSO.PsoDataSection) | __ |
@@ -129,8 +139,14 @@
 | [`PsoEnumEntryInfo`](RageLib.GTA5.PSO.PsoEnumEntryInfo) | __ |
 | [`PsoEnumInfo`](RageLib.GTA5.PSO.PsoEnumInfo) | __ |
 | [`PsoFile`](RageLib.GTA5.PSO.PsoFile) | __ |
+| [`PsoInfo`](RageLib.GTA5.PSO.PsoInfo) | __ |
+| [`PsoPSIGSection`](RageLib.GTA5.PSO.PsoPSIGSection) | __ |
+| [`PsoSTRESection`](RageLib.GTA5.PSO.PsoSTRESection) | __ |
+| [`PsoSTRFSection`](RageLib.GTA5.PSO.PsoSTRFSection) | __ |
+| [`PsoSTRSSection`](RageLib.GTA5.PSO.PsoSTRSSection) | __ |
 | [`PsoStructureEntryInfo`](RageLib.GTA5.PSO.PsoStructureEntryInfo) | __ |
 | [`PsoStructureInfo`](RageLib.GTA5.PSO.PsoStructureInfo) | __ |
+| [`PsoUtils`](RageLib.GTA5.PSO.PsoUtils) | __ |
 ## `RageLib.GTA5.RBFWrappers` namespace
 
 | class | description |
@@ -176,6 +192,11 @@
 | [`FragDrawableWrapper_GTA5_pc`](RageLib.GTA5.ResourceWrappers.PC.Fragments.FragDrawableWrapper_GTA5_pc) | __ |
 | [`FragmentFileWrapper_GTA5_pc`](RageLib.GTA5.ResourceWrappers.PC.Fragments.FragmentFileWrapper_GTA5_pc) | _Represents a wrapper for a GTA5PC fragment file._ |
 | [`FragTypeWrapper_GTA5_pc`](RageLib.GTA5.ResourceWrappers.PC.Fragments.FragTypeWrapper_GTA5_pc) | __ |
+## `RageLib.GTA5.ResourceWrappers.PC` namespace
+
+| class | description |
+| --- | --- |
+| [`MetaXmlBase`](RageLib.GTA5.ResourceWrappers.PC.MetaXmlBase) | __ |
 ## `RageLib.GTA5.ResourceWrappers.PC.Meta.Data` namespace
 
 | class | description |
@@ -198,10 +219,91 @@
 
 | class | description |
 | --- | --- |
-| [`MetaReader`](RageLib.GTA5.ResourceWrappers.PC.Meta.MetaReader) | __ |
-| [`MetaWriter`](RageLib.GTA5.ResourceWrappers.PC.Meta.MetaWriter) | __ |
-| [`MetaXmlExporter`](RageLib.GTA5.ResourceWrappers.PC.Meta.MetaXmlExporter) | __ |
-| [`MetaXmlImporter`](RageLib.GTA5.ResourceWrappers.PC.Meta.MetaXmlImporter) | __ |
+| [`MetaXml`](RageLib.GTA5.ResourceWrappers.PC.Meta.MetaXml) | __ |
+| [`XmlMeta`](RageLib.GTA5.ResourceWrappers.PC.Meta.XmlMeta) | __ |
+## `RageLib.GTA5.ResourceWrappers.PC.Meta.MetaXml` namespace
+
+| class | description |
+| --- | --- |
+| [`MetaCont`](RageLib.GTA5.ResourceWrappers.PC.Meta.MetaXml.MetaCont) | __ |
+## `RageLib.GTA5.ResourceWrappers.PC.Meta.Structures` namespace
+
+| class | description |
+| --- | --- |
+| [`MCAnchorProps`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCAnchorProps) | __ |
+| [`MCBaseArchetypeDef`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCBaseArchetypeDef) | __ |
+| [`MCBlockDesc`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCBlockDesc) | __ |
+| [`MCCarGen`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCCarGen) | __ |
+| [`MCComponentInfo`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCComponentInfo) | __ |
+| [`MCCompositeEntityType`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCCompositeEntityType) | __ |
+| [`MCCreatureMetaData`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCCreatureMetaData) | __ |
+| [`MCDistantLODLight`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCDistantLODLight) | __ |
+| [`MCEntityDef`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCEntityDef) | __ |
+| [`MCExtensionDefAudioCollisionSettings`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCExtensionDefAudioCollisionSettings) | __ |
+| [`MCExtensionDefAudioEmitter`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCExtensionDefAudioEmitter) | __ |
+| [`MCExtensionDefBuoyancy`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCExtensionDefBuoyancy) | __ |
+| [`MCExtensionDefDoor`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCExtensionDefDoor) | __ |
+| [`MCExtensionDefExplosionEffect`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCExtensionDefExplosionEffect) | __ |
+| [`MCExtensionDefExpression`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCExtensionDefExpression) | __ |
+| [`MCExtensionDefLadder`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCExtensionDefLadder) | __ |
+| [`MCExtensionDefLightEffect`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCExtensionDefLightEffect) | __ |
+| [`MCExtensionDefLightShaft`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCExtensionDefLightShaft) | __ |
+| [`MCExtensionDefParticleEffect`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCExtensionDefParticleEffect) | __ |
+| [`MCExtensionDefProcObject`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCExtensionDefProcObject) | __ |
+| [`MCExtensionDefSpawnPoint`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCExtensionDefSpawnPoint) | __ |
+| [`MCExtensionDefSpawnPointOverride`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCExtensionDefSpawnPointOverride) | __ |
+| [`MCExtensionDefWindDisturbance`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCExtensionDefWindDisturbance) | __ |
+| [`MCLightAttrDef`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCLightAttrDef) | __ |
+| [`MCLODLight`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCLODLight) | __ |
+| [`MCMapData`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCMapData) | __ |
+| [`MCMapTypes`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCMapTypes) | __ |
+| [`MCMloArchetypeDef`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCMloArchetypeDef) | __ |
+| [`MCMloEntitySet`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCMloEntitySet) | __ |
+| [`MCMloInstanceDef`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCMloInstanceDef) | __ |
+| [`MCMloPortalDef`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCMloPortalDef) | __ |
+| [`MCMloRoomDef`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCMloRoomDef) | __ |
+| [`MCMloTimeCycleModifier`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCMloTimeCycleModifier) | __ |
+| [`MCPedCompExpressionData`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCPedCompExpressionData) | __ |
+| [`MCPedPropExpressionData`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCPedPropExpressionData) | __ |
+| [`MCScenarioChain`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCScenarioChain) | __ |
+| [`MCScenarioChainingEdge`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCScenarioChainingEdge) | __ |
+| [`MCScenarioChainingNode`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCScenarioChainingNode) | __ |
+| [`MCScenarioEntityOverride`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCScenarioEntityOverride) | __ |
+| [`MCScenarioPoint`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCScenarioPoint) | __ |
+| [`MCScenarioPointCluster`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCScenarioPointCluster) | __ |
+| [`MCScenarioPointContainer`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCScenarioPointContainer) | __ |
+| [`MCScenarioPointLookUps`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCScenarioPointLookUps) | __ |
+| [`MCScenarioPointRegion`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCScenarioPointRegion) | __ |
+| [`MCShaderVariableComponent`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCShaderVariableComponent) | __ |
+| [`MCStreamingRequestFrame`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCStreamingRequestFrame) | __ |
+| [`MCStreamingRequestRecord`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCStreamingRequestRecord) | __ |
+| [`MCTimeArchetypeDef`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCTimeArchetypeDef) | __ |
+| [`MCTimeCycleModifier`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MCTimeCycleModifier) | __ |
+| [`MetaStructureWrapper`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MetaStructureWrapper) | __ |
+| [`Mrage__fwGrassInstanceListDef`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.Mrage__fwGrassInstanceListDef) | __ |
+| [`Mrage__fwGrassInstanceListDef__InstanceData`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.Mrage__fwGrassInstanceListDef__InstanceData) | __ |
+| [`Mrage__fwInstancedMapData`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.Mrage__fwInstancedMapData) | __ |
+| [`Mrage__phVerletClothCustomBounds`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.Mrage__phVerletClothCustomBounds) | __ |
+| [`Mrage__spdAABB`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.Mrage__spdAABB) | __ |
+| [`Mrage__spdGrid2D`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.Mrage__spdGrid2D) | __ |
+| [`Mrage__spdSphere`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.Mrage__spdSphere) | __ |
+| [`MUnk_1036962405`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_1036962405) | __ |
+| [`MUnk_1358189812`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_1358189812) | __ |
+| [`MUnk_1535046754`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_1535046754) | __ |
+| [`MUnk_1701774085`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_1701774085) | __ |
+| [`MUnk_1980345114`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_1980345114) | __ |
+| [`MUnk_2236980467`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_2236980467) | __ |
+| [`MUnk_253191135`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_253191135) | __ |
+| [`MUnk_254518642`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_254518642) | __ |
+| [`MUnk_2741784237`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_2741784237) | __ |
+| [`MUnk_2858946626`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_2858946626) | __ |
+| [`MUnk_3430328684`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_3430328684) | __ |
+| [`MUnk_3538495220`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_3538495220) | __ |
+| [`MUnk_376833625`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_376833625) | __ |
+| [`MUnk_4023740759`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_4023740759) | __ |
+| [`MUnk_94549140`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_94549140) | __ |
+| [`MUnk_975711773`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MUnk_975711773) | __ |
+| [`MVECTOR3`](RageLib.GTA5.ResourceWrappers.PC.Meta.Structures.MVECTOR3) | __ |
 ## `RageLib.GTA5.ResourceWrappers.PC.Meta.Types` namespace
 
 | class | description |
@@ -228,26 +330,34 @@
 | [`MetaInt32_Enum2`](RageLib.GTA5.ResourceWrappers.PC.Meta.Types.MetaInt32_Enum2) | __ |
 | [`MetaInt32_Enum3`](RageLib.GTA5.ResourceWrappers.PC.Meta.Types.MetaInt32_Enum3) | __ |
 | [`MetaInt32_Hash`](RageLib.GTA5.ResourceWrappers.PC.Meta.Types.MetaInt32_Hash) | __ |
-| [`MetaStructure`](RageLib.GTA5.ResourceWrappers.PC.Meta.Types.MetaStructure) | __ |
 ## `RageLib.GTA5.ResourceWrappers.PC.Particles` namespace
 
 | class | description |
 | --- | --- |
 | [`ParticlesFileWrapper_GTA5_pc`](RageLib.GTA5.ResourceWrappers.PC.Particles.ParticlesFileWrapper_GTA5_pc) | __ |
 | [`ParticlesWrapper_GTA5_pc`](RageLib.GTA5.ResourceWrappers.PC.Particles.ParticlesWrapper_GTA5_pc) | __ |
-## `RageLib.GTA5.Tests.ResourceWrappers.PC.Meta` namespace
+## `RageLib.GTA5.ResourceWrappers.PC.PSO` namespace
 
 | class | description |
 | --- | --- |
-| [`MetaXmlExporterIntegrationTests`](RageLib.GTA5.Tests.ResourceWrappers.PC.Meta.MetaXmlExporterIntegrationTests) | __ |
-| [`MetaXmlImporterIntegrationTests`](RageLib.GTA5.Tests.ResourceWrappers.PC.Meta.MetaXmlImporterIntegrationTests) | __ |
-| [`TestDataset`](RageLib.GTA5.Tests.ResourceWrappers.PC.Meta.TestDataset) | __ |
+| [`PsoXml`](RageLib.GTA5.ResourceWrappers.PC.PSO.PsoXml) | __ |
+## `RageLib.GTA5.ResourceWrappers.PC.PSO.PsoXml` namespace
+
+| class | description |
+| --- | --- |
+| [`PsoCont`](RageLib.GTA5.ResourceWrappers.PC.PSO.PsoXml.PsoCont) | __ |
+## `RageLib.GTA5.ResourceWrappers.PC.RBF` namespace
+
+| class | description |
+| --- | --- |
+| [`RbfXml`](RageLib.GTA5.ResourceWrappers.PC.RBF.RbfXml) | __ |
 ## `RageLib.GTA5.Utilities` namespace
 
 | class | description |
 | --- | --- |
 | [`ArchiveUtilities`](RageLib.GTA5.Utilities.ArchiveUtilities) | __ |
 | [`FileUtilities`](RageLib.GTA5.Utilities.FileUtilities) | __ |
+| [`FloatUtil`](RageLib.GTA5.Utilities.FloatUtil) | __ |
 | [`GameRebuilder`](RageLib.GTA5.Utilities.GameRebuilder) | __ |
 | [`MetaUtilities`](RageLib.GTA5.Utilities.MetaUtilities) | __ |
 | [`RebuildResourceFileHandler`](RageLib.GTA5.Utilities.RebuildResourceFileHandler) | __ |
@@ -316,6 +426,12 @@
 | [`BoundMaterial`](RageLib.Resources.GTA5.PC.Bounds.BoundMaterial) | __ |
 | [`BoundPlane`](RageLib.Resources.GTA5.PC.Bounds.BoundPlane) | __ |
 | [`BoundPolygon`](RageLib.Resources.GTA5.PC.Bounds.BoundPolygon) | __ |
+| [`BoundPolygonBase`](RageLib.Resources.GTA5.PC.Bounds.BoundPolygonBase) | __ |
+| [`BoundPolygonBox`](RageLib.Resources.GTA5.PC.Bounds.BoundPolygonBox) | __ |
+| [`BoundPolygonCapsule`](RageLib.Resources.GTA5.PC.Bounds.BoundPolygonCapsule) | __ |
+| [`BoundPolygonCylinder`](RageLib.Resources.GTA5.PC.Bounds.BoundPolygonCylinder) | __ |
+| [`BoundPolygonSphere`](RageLib.Resources.GTA5.PC.Bounds.BoundPolygonSphere) | __ |
+| [`BoundPolygonTriangle`](RageLib.Resources.GTA5.PC.Bounds.BoundPolygonTriangle) | __ |
 | [`BoundSphere`](RageLib.Resources.GTA5.PC.Bounds.BoundSphere) | __ |
 | [`BoundVertex`](RageLib.Resources.GTA5.PC.Bounds.BoundVertex) | __ |
 | [`BVH`](RageLib.Resources.GTA5.PC.Bounds.BVH) | __ |
@@ -423,6 +539,19 @@
 | [`Unknown_F_002`](RageLib.Resources.GTA5.PC.Fragments.Unknown_F_002) | __ |
 | [`Unknown_F_003`](RageLib.Resources.GTA5.PC.Fragments.Unknown_F_003) | __ |
 | [`Unknown_F_004`](RageLib.Resources.GTA5.PC.Fragments.Unknown_F_004) | __ |
+## `RageLib.Resources.GTA5.PC.GameFiles` namespace
+
+| class | description |
+| --- | --- |
+| [`GameFileBase`](RageLib.Resources.GTA5.PC.GameFiles.GameFileBase) | __ |
+| [`GameFileBase_Resource`](RageLib.Resources.GTA5.PC.GameFiles.GameFileBase_Resource) | __ |
+| [`Gxt2Entry`](RageLib.Resources.GTA5.PC.GameFiles.Gxt2Entry) | __ |
+| [`Gxt2File`](RageLib.Resources.GTA5.PC.GameFiles.Gxt2File) | __ |
+| [`YbnFile`](RageLib.Resources.GTA5.PC.GameFiles.YbnFile) | __ |
+| [`YdrFile`](RageLib.Resources.GTA5.PC.GameFiles.YdrFile) | __ |
+| [`YmapFile`](RageLib.Resources.GTA5.PC.GameFiles.YmapFile) | __ |
+| [`YmtPedDefinitionFile`](RageLib.Resources.GTA5.PC.GameFiles.YmtPedDefinitionFile) | __ |
+| [`YtypFile`](RageLib.Resources.GTA5.PC.GameFiles.YtypFile) | __ |
 ## `RageLib.Resources.GTA5.PC.Meta` namespace
 
 | class | description |
@@ -430,9 +559,61 @@
 | [`DataBlock`](RageLib.Resources.GTA5.PC.Meta.DataBlock) | __ |
 | [`EnumEntryInfo`](RageLib.Resources.GTA5.PC.Meta.EnumEntryInfo) | __ |
 | [`EnumInfo`](RageLib.Resources.GTA5.PC.Meta.EnumInfo) | __ |
+| [`MetaBuilder`](RageLib.Resources.GTA5.PC.Meta.MetaBuilder) | __ |
+| [`MetaBuilderBlock`](RageLib.Resources.GTA5.PC.Meta.MetaBuilderBlock) | __ |
 | [`MetaFile`](RageLib.Resources.GTA5.PC.Meta.MetaFile) | __ |
+| [`MetaInfo`](RageLib.Resources.GTA5.PC.Meta.MetaInfo) | __ |
+| [`MetaUtils`](RageLib.Resources.GTA5.PC.Meta.MetaUtils) | __ |
+| [`MetaWrapper`](RageLib.Resources.GTA5.PC.Meta.MetaWrapper) | __ |
 | [`StructureEntryInfo`](RageLib.Resources.GTA5.PC.Meta.StructureEntryInfo) | __ |
 | [`StructureInfo`](RageLib.Resources.GTA5.PC.Meta.StructureInfo) | __ |
+## `RageLib.Resources.GTA5.PC.Meta.ExtendedTypes` namespace
+
+| class | description |
+| --- | --- |
+| [`CBaseArchetypeDef`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CBaseArchetypeDef) | __ |
+| [`CBlockDesc`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CBlockDesc) | __ |
+| [`CCarGen`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CCarGen) | __ |
+| [`CCompositeEntityType`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CCompositeEntityType) | __ |
+| [`CDistantLODLight`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CDistantLODLight) | __ |
+| [`CEntityDef`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CEntityDef) | __ |
+| [`CExtensionDefAudioCollisionSettings`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CExtensionDefAudioCollisionSettings) | __ |
+| [`CExtensionDefAudioEmitter`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CExtensionDefAudioEmitter) | __ |
+| [`CExtensionDefBuoyancy`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CExtensionDefBuoyancy) | __ |
+| [`CExtensionDefDoor`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CExtensionDefDoor) | __ |
+| [`CExtensionDefExplosionEffect`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CExtensionDefExplosionEffect) | __ |
+| [`CExtensionDefExpression`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CExtensionDefExpression) | __ |
+| [`CExtensionDefLadder`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CExtensionDefLadder) | __ |
+| [`CExtensionDefLightEffect`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CExtensionDefLightEffect) | __ |
+| [`CExtensionDefLightShaft`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CExtensionDefLightShaft) | __ |
+| [`CExtensionDefParticleEffect`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CExtensionDefParticleEffect) | __ |
+| [`CExtensionDefProcObject`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CExtensionDefProcObject) | __ |
+| [`CExtensionDefSpawnPoint`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CExtensionDefSpawnPoint) | __ |
+| [`CExtensionDefSpawnPointOverride`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CExtensionDefSpawnPointOverride) | __ |
+| [`CExtensionDefWindDisturbance`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CExtensionDefWindDisturbance) | __ |
+| [`CLightAttrDef`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CLightAttrDef) | __ |
+| [`CLODLight`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CLODLight) | __ |
+| [`CMapData`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CMapData) | __ |
+| [`CMapTypes`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CMapTypes) | __ |
+| [`CMloArchetypeDef`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CMloArchetypeDef) | __ |
+| [`CMloEntitySet`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CMloEntitySet) | __ |
+| [`CMloInstanceDef`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CMloInstanceDef) | __ |
+| [`CMloPortalDef`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CMloPortalDef) | __ |
+| [`CMloRoomDef`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CMloRoomDef) | __ |
+| [`CMloTimeCycleModifier`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CMloTimeCycleModifier) | __ |
+| [`CTimeArchetypeDef`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CTimeArchetypeDef) | __ |
+| [`CTimeCycleModifier`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.CTimeCycleModifier) | __ |
+| [`rage__fwGrassInstanceListDef`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.rage__fwGrassInstanceListDef) | __ |
+| [`rage__fwGrassInstanceListDef__InstanceData`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.rage__fwGrassInstanceListDef__InstanceData) | __ |
+| [`rage__fwInstancedMapData`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.rage__fwInstancedMapData) | __ |
+| [`rage__phVerletClothCustomBounds`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.rage__phVerletClothCustomBounds) | __ |
+| [`rage__spdAABB`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.rage__spdAABB) | __ |
+| [`Unk_1701774085`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.Unk_1701774085) | __ |
+| [`Unk_1980345114`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.Unk_1980345114) | __ |
+| [`Unk_2741784237`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.Unk_2741784237) | __ |
+| [`Unk_3430328684`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.Unk_3430328684) | __ |
+| [`Unk_975711773`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.Unk_975711773) | __ |
+| [`VECTOR3`](RageLib.Resources.GTA5.PC.Meta.ExtendedTypes.VECTOR3) | __ |
 ## `RageLib.Resources.GTA5.PC.Navigations` namespace
 
 | class | description |
@@ -522,6 +703,11 @@
 | [`Unknown_P_011`](RageLib.Resources.GTA5.PC.Particles.Unknown_P_011) | __ |
 | [`Unknown_P_012`](RageLib.Resources.GTA5.PC.Particles.Unknown_P_012) | __ |
 | [`Unknown_P_013`](RageLib.Resources.GTA5.PC.Particles.Unknown_P_013) | __ |
+## `RageLib.Resources.GTA5.PC.PSO` namespace
+
+| class | description |
+| --- | --- |
+| [`PsoBuilder`](RageLib.Resources.GTA5.PC.PSO.PsoBuilder) | __ |
 ## `RageLib.Resources.GTA5.PC.Textures` namespace
 
 | class | description |

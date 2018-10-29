@@ -52,7 +52,12 @@ public class MetaFile : FileBase64_GTA5_pc
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
+| method | `[] FindBlocks(MetaName name)` | __ |
+| method | `DataBlock GetBlock(int id)` | __ |
 | method | `[] GetReferences()` | _Returns a list of data blocks which are referenced by this block._ |
+| method | `DataBlock GetRootBlock()` | __ |
+| method | `DataBlock GetRootBlock(MetaName name)` | __ |
+| method | `static operator XmlDocument(MetaFile meta)` | __ |
 | method | `void Read(ResourceDataReader reader, params object[] parameters)` | _Reads the data-block from a stream._ |
 | method | `void Write(ResourceDataWriter writer, params object[] parameters)` | _Writes the data-block to a stream._ |
 #### Events

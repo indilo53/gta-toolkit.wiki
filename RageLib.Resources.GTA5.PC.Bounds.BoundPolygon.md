@@ -24,10 +24,12 @@ public class BoundPolygon : ResourceSystemBlock
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
+| property | `Polygon` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
+| method | `BoundPolygonBase GetPolygon()` | __ |
 | method | `void Read(ResourceDataReader reader, params object[] parameters)` | _Reads the data-block from a stream._ |
 | method | `void Write(ResourceDataWriter writer, params object[] parameters)` | _Writes the data-block to a stream._ |
 #### Events

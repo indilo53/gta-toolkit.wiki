@@ -20,6 +20,8 @@ public class StructureEntryInfo : ResourceSystemBlock
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
+| method | ` StructureEntryInfo ()` | __
+| method | ` StructureEntryInfo (int entryNameHash, int dataOffset, StructureEntryDataType structureEntryDataType, byte unknown_9h, short referenceTypeIndex, int referenceKey)` | __
 #### Properties
 
 | :white_large_square: | name | description |

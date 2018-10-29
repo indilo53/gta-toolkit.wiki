@@ -18,6 +18,8 @@ public class PsoEnumInfo : PsoElementInfo
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
+| method | ` PsoEnumInfo ()` | __
+| method | ` PsoEnumInfo (byte type, List< PsoEnumEntryInfo > entries)` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -29,6 +31,7 @@ public class PsoEnumInfo : PsoElementInfo
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
+| method | `PsoEnumEntryInfo FindEntry(int val)` | __ |
 | method | `void Read(DataReader reader)` | __ |
 | method | `void Write(DataWriter writer)` | __ |
 #### Events

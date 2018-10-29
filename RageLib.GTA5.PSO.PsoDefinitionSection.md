@@ -22,6 +22,7 @@ public class PsoDefinitionSection
 | :white_large_square: | name | description |
 | --- | --- | --- |
 | property | `Ident` | __ |
+| property | `Length` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

@@ -27,6 +27,7 @@ public class RbfStructure : IRbfType
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
+| method | `IRbfType FindChild(string name)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

@@ -25,7 +25,9 @@ public class CryptoIO
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
+| method | `[][] ReadNgKeys(byte[] data)` | __ |
 | method | `[][] ReadNgKeys(string fileName)` | __ |
+| method | `[][][] ReadNgTables(byte[] data)` | __ |
 | method | `[][][] ReadNgTables(string fileName)` | __ |
 | method | `void WriteNgKeys(string fileName, byte[][] keys)` | __ |
 | method | `void WriteNgTables(string fileName, uint[][][] tableData)` | __ |

@@ -20,6 +20,8 @@ public class StructureInfo : ResourceSystemBlock
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
+| method | ` StructureInfo ()` | __
+| method | ` StructureInfo (int structureNameHash, int structureKey, int unknown_8h, int unknown_Ch, long entriesPointer, int structureLength, short unknown_1Ch, ResourceSimpleArray< StructureEntryInfo > entries)` | __
 #### Properties
 
 | :white_large_square: | name | description |

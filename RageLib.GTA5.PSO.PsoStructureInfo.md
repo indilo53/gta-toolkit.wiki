@@ -18,6 +18,8 @@ public class PsoStructureInfo : PsoElementInfo
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
+| method | ` PsoStructureInfo ()` | __
+| method | ` PsoStructureInfo (byte type, byte unk, int structureLength, uint unk_ch, List< PsoStructureEntryInfo > entries)` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -32,6 +34,8 @@ public class PsoStructureInfo : PsoElementInfo
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
+| method | `PsoStructureEntryInfo FindEntry(MetaName name)` | __ |
+| method | `PsoStructureEntryInfo GetEntry(int id)` | __ |
 | method | `void Read(DataReader reader)` | __ |
 | method | `void Write(DataWriter writer)` | __ |
 #### Events

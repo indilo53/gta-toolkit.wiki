@@ -23,6 +23,7 @@ public class PsoElementInfo
 
 | :white_large_square: | name | description |
 | --- | --- | --- |
+| property | `IndexInfo` | __ |
 #### Methods
 
 | :white_large_square: | prototype | description |

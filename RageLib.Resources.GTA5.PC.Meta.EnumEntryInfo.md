@@ -20,6 +20,8 @@ public class EnumEntryInfo : ResourceSystemBlock
 
 | :white_large_square: | prototype | description
 | --- | --- | --- |
+| method | ` EnumEntryInfo ()` | __
+| method | ` EnumEntryInfo (int entryNameHash, int entryValue)` | __
 #### Properties
 
 | :white_large_square: | name | description |
