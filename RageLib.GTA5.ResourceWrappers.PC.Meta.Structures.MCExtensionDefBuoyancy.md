@@ -20,7 +20,6 @@ public class MCExtensionDefBuoyancy
 | --- | --- | --- |
 | method | ` MCExtensionDefBuoyancy ()` | __
 | method | ` MCExtensionDefBuoyancy ()` | __
-| method | ` MCExtensionDefBuoyancy ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCExtensionDefBuoyancy
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefBuoyancy CExtensionDefBuoyancy)` | __ |
 | method | `void Parse(MetaFile meta, CExtensionDefBuoyancy CExtensionDefBuoyancy)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefBuoyancy CExtensionDefBuoyancy)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

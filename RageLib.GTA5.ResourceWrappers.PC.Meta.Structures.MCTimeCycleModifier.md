@@ -20,7 +20,6 @@ public class MCTimeCycleModifier
 | --- | --- | --- |
 | method | ` MCTimeCycleModifier ()` | __
 | method | ` MCTimeCycleModifier ()` | __
-| method | ` MCTimeCycleModifier ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCTimeCycleModifier
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CTimeCycleModifier CTimeCycleModifier)` | __ |
 | method | `void Parse(MetaFile meta, CTimeCycleModifier CTimeCycleModifier)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CTimeCycleModifier CTimeCycleModifier)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

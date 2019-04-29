@@ -20,7 +20,6 @@ public class MUnk_1036962405
 | --- | --- | --- |
 | method | ` MUnk_1036962405 ()` | __
 | method | ` MUnk_1036962405 ()` | __
-| method | ` MUnk_1036962405 ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MUnk_1036962405
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.Unk_1036962405 Unk_1036962405)` | __ |
 | method | `void Parse(MetaFile meta, Unk_1036962405 Unk_1036962405)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.Unk_1036962405 Unk_1036962405)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

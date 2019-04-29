@@ -20,7 +20,6 @@ public class MCShaderVariableComponent
 | --- | --- | --- |
 | method | ` MCShaderVariableComponent ()` | __
 | method | ` MCShaderVariableComponent ()` | __
-| method | ` MCShaderVariableComponent ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCShaderVariableComponent
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CShaderVariableComponent CShaderVariableComponent)` | __ |
 | method | `void Parse(MetaFile meta, CShaderVariableComponent CShaderVariableComponent)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CShaderVariableComponent CShaderVariableComponent)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

@@ -26,10 +26,7 @@ public class MetaStructureWrapper
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
 | method | `void AddMetaPointers< T1 >(MetaBuilder mb, List< MetaPOINTER > mptrs, MetaName name, IEnumerable< T1 > objs)` | __ |
-| method | `void AddMetaPointers< T1 >(MetaBuilder mb, List< MetaPOINTER > mptrs, MetaName name, IEnumerable< T1 > objs)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Parse(MetaFile meta, T metaStructure)` | __ |
 | method | `void Parse(MetaFile meta, T metaStructure)` | __ |
 #### Events
 

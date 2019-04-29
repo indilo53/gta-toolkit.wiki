@@ -20,7 +20,6 @@ public class MCExtensionDefExplosionEffect
 | --- | --- | --- |
 | method | ` MCExtensionDefExplosionEffect ()` | __
 | method | ` MCExtensionDefExplosionEffect ()` | __
-| method | ` MCExtensionDefExplosionEffect ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCExtensionDefExplosionEffect
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefExplosionEffect CExtensionDefExplosionEffect)` | __ |
 | method | `void Parse(MetaFile meta, CExtensionDefExplosionEffect CExtensionDefExplosionEffect)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefExplosionEffect CExtensionDefExplosionEffect)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

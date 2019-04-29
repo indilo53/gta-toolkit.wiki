@@ -20,7 +20,6 @@ public class MCExtensionDefProcObject
 | --- | --- | --- |
 | method | ` MCExtensionDefProcObject ()` | __
 | method | ` MCExtensionDefProcObject ()` | __
-| method | ` MCExtensionDefProcObject ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCExtensionDefProcObject
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefProcObject CExtensionDefProcObject)` | __ |
 | method | `void Parse(MetaFile meta, CExtensionDefProcObject CExtensionDefProcObject)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefProcObject CExtensionDefProcObject)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

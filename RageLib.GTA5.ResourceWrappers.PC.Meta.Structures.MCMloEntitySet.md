@@ -20,7 +20,6 @@ public class MCMloEntitySet
 | --- | --- | --- |
 | method | ` MCMloEntitySet ()` | __
 | method | ` MCMloEntitySet ()` | __
-| method | ` MCMloEntitySet ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -29,14 +28,14 @@ public class MCMloEntitySet
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
+| method | `int AddEntity(MCEntityDef entity, int room)` | __ |
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CMloEntitySet CMloEntitySet)` | __ |
 | method | `void Parse(MetaFile meta, CMloEntitySet CMloEntitySet)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CMloEntitySet CMloEntitySet)` | __ |
+| method | `void RemoveEntity(MCEntityDef entity)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

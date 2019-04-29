@@ -20,7 +20,6 @@ public class MCExtensionDefAudioCollisionSettings
 | --- | --- | --- |
 | method | ` MCExtensionDefAudioCollisionSettings ()` | __
 | method | ` MCExtensionDefAudioCollisionSettings ()` | __
-| method | ` MCExtensionDefAudioCollisionSettings ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCExtensionDefAudioCollisionSettings
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefAudioCollisionSettings CExtensionDefAudioCollisionSettings)` | __ |
 | method | `void Parse(MetaFile meta, CExtensionDefAudioCollisionSettings CExtensionDefAudioCollisionSettings)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefAudioCollisionSettings CExtensionDefAudioCollisionSettings)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

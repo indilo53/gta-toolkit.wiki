@@ -20,7 +20,6 @@ public class MCBlockDesc
 | --- | --- | --- |
 | method | ` MCBlockDesc ()` | __
 | method | ` MCBlockDesc ()` | __
-| method | ` MCBlockDesc ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCBlockDesc
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CBlockDesc CBlockDesc)` | __ |
 | method | `void Parse(MetaFile meta, CBlockDesc CBlockDesc)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CBlockDesc CBlockDesc)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

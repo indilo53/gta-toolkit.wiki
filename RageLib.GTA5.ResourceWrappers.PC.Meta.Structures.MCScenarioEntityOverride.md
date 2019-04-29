@@ -20,7 +20,6 @@ public class MCScenarioEntityOverride
 | --- | --- | --- |
 | method | ` MCScenarioEntityOverride ()` | __
 | method | ` MCScenarioEntityOverride ()` | __
-| method | ` MCScenarioEntityOverride ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCScenarioEntityOverride
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CScenarioEntityOverride CScenarioEntityOverride)` | __ |
 | method | `void Parse(MetaFile meta, CScenarioEntityOverride CScenarioEntityOverride)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CScenarioEntityOverride CScenarioEntityOverride)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

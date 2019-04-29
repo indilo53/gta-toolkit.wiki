@@ -32,7 +32,6 @@ public class FloatUtil
 | method | `string GetVector3XmlString(Vector3 v)` | __ |
 | method | `string GetVector4String(Vector4 v)` | __ |
 | method | `string GetVector4XmlString(Vector4 v)` | __ |
-| method | `bool IsEqual(float a, float b)` | __ |
 | method | `float Parse(string s)` | __ |
 | method | `Vector3 ParseVector3String(string s)` | __ |
 | method | `Vector4 ParseVector4String(string s)` | __ |

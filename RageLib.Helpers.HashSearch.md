@@ -25,8 +25,8 @@ public class HashSearch
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| method | `[] SearchHash(Stream stream, byte[] hash, int alignment=1, int length=32)` | __ |
-| method | `[][] SearchHashes(Stream stream, IList< byte[]> hashes, int alignment=1, int length=32)` | __ |
+| method | `[] SearchHash(Stream stream, byte[] hash, int length=32)` | __ |
+| method | `[][] SearchHashes(Stream stream, IList< byte[]> hashes, int length=32)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

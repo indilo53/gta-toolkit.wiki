@@ -20,7 +20,6 @@ public class MCMloPortalDef
 | --- | --- | --- |
 | method | ` MCMloPortalDef ()` | __
 | method | ` MCMloPortalDef ()` | __
-| method | ` MCMloPortalDef ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCMloPortalDef
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CMloPortalDef CMloPortalDef)` | __ |
 | method | `void Parse(MetaFile meta, CMloPortalDef CMloPortalDef)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CMloPortalDef CMloPortalDef)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

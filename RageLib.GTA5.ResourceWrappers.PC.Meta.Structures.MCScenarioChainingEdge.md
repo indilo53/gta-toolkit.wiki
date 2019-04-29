@@ -20,7 +20,6 @@ public class MCScenarioChainingEdge
 | --- | --- | --- |
 | method | ` MCScenarioChainingEdge ()` | __
 | method | ` MCScenarioChainingEdge ()` | __
-| method | ` MCScenarioChainingEdge ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCScenarioChainingEdge
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CScenarioChainingEdge CScenarioChainingEdge)` | __ |
 | method | `void Parse(MetaFile meta, CScenarioChainingEdge CScenarioChainingEdge)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CScenarioChainingEdge CScenarioChainingEdge)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

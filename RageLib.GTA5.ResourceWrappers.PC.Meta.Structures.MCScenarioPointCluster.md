@@ -20,7 +20,6 @@ public class MCScenarioPointCluster
 | --- | --- | --- |
 | method | ` MCScenarioPointCluster ()` | __
 | method | ` MCScenarioPointCluster ()` | __
-| method | ` MCScenarioPointCluster ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCScenarioPointCluster
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CScenarioPointCluster CScenarioPointCluster)` | __ |
 | method | `void Parse(MetaFile meta, CScenarioPointCluster CScenarioPointCluster)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CScenarioPointCluster CScenarioPointCluster)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

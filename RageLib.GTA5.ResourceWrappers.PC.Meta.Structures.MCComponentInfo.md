@@ -20,7 +20,6 @@ public class MCComponentInfo
 | --- | --- | --- |
 | method | ` MCComponentInfo ()` | __
 | method | ` MCComponentInfo ()` | __
-| method | ` MCComponentInfo ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCComponentInfo
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CComponentInfo CComponentInfo)` | __ |
 | method | `void Parse(MetaFile meta, CComponentInfo CComponentInfo)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CComponentInfo CComponentInfo)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

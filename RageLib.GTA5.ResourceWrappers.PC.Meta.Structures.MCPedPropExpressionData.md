@@ -20,7 +20,6 @@ public class MCPedPropExpressionData
 | --- | --- | --- |
 | method | ` MCPedPropExpressionData ()` | __
 | method | ` MCPedPropExpressionData ()` | __
-| method | ` MCPedPropExpressionData ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCPedPropExpressionData
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CPedPropExpressionData CPedPropExpressionData)` | __ |
 | method | `void Parse(MetaFile meta, CPedPropExpressionData CPedPropExpressionData)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CPedPropExpressionData CPedPropExpressionData)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

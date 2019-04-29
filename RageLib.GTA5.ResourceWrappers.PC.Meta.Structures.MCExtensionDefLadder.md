@@ -20,7 +20,6 @@ public class MCExtensionDefLadder
 | --- | --- | --- |
 | method | ` MCExtensionDefLadder ()` | __
 | method | ` MCExtensionDefLadder ()` | __
-| method | ` MCExtensionDefLadder ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCExtensionDefLadder
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefLadder CExtensionDefLadder)` | __ |
 | method | `void Parse(MetaFile meta, CExtensionDefLadder CExtensionDefLadder)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefLadder CExtensionDefLadder)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

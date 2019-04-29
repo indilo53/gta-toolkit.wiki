@@ -20,7 +20,6 @@ public class MCAnchorProps
 | --- | --- | --- |
 | method | ` MCAnchorProps ()` | __
 | method | ` MCAnchorProps (MUnk_2858946626 parent)` | __
-| method | ` MCAnchorProps ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -34,10 +33,8 @@ public class MCAnchorProps
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CAnchorProps CAnchorProps)` | __ |
 | method | `void Parse(MetaFile meta, CAnchorProps CAnchorProps)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CAnchorProps CAnchorProps)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

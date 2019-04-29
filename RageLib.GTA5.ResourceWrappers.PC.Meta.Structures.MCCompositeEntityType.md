@@ -20,7 +20,6 @@ public class MCCompositeEntityType
 | --- | --- | --- |
 | method | ` MCCompositeEntityType ()` | __
 | method | ` MCCompositeEntityType ()` | __
-| method | ` MCCompositeEntityType ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCCompositeEntityType
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CCompositeEntityType CCompositeEntityType)` | __ |
 | method | `void Parse(MetaFile meta, CCompositeEntityType CCompositeEntityType)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CCompositeEntityType CCompositeEntityType)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

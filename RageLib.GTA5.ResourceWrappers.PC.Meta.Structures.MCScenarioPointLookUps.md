@@ -20,7 +20,6 @@ public class MCScenarioPointLookUps
 | --- | --- | --- |
 | method | ` MCScenarioPointLookUps ()` | __
 | method | ` MCScenarioPointLookUps ()` | __
-| method | ` MCScenarioPointLookUps ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCScenarioPointLookUps
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CScenarioPointLookUps CScenarioPointLookUps)` | __ |
 | method | `void Parse(MetaFile meta, CScenarioPointLookUps CScenarioPointLookUps)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CScenarioPointLookUps CScenarioPointLookUps)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

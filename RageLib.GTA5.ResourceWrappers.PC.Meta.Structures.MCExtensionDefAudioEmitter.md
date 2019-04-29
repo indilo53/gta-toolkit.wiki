@@ -20,7 +20,6 @@ public class MCExtensionDefAudioEmitter
 | --- | --- | --- |
 | method | ` MCExtensionDefAudioEmitter ()` | __
 | method | ` MCExtensionDefAudioEmitter ()` | __
-| method | ` MCExtensionDefAudioEmitter ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCExtensionDefAudioEmitter
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefAudioEmitter CExtensionDefAudioEmitter)` | __ |
 | method | `void Parse(MetaFile meta, CExtensionDefAudioEmitter CExtensionDefAudioEmitter)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefAudioEmitter CExtensionDefAudioEmitter)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

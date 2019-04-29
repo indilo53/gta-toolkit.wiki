@@ -20,7 +20,6 @@ public class Mrage__fwGrassInstanceListDef__InstanceData
 | --- | --- | --- |
 | method | ` Mrage__fwGrassInstanceListDef__InstanceData ()` | __
 | method | ` Mrage__fwGrassInstanceListDef__InstanceData ()` | __
-| method | ` Mrage__fwGrassInstanceListDef__InstanceData ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class Mrage__fwGrassInstanceListDef__InstanceData
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.rage__fwGrassInstanceListDef__InstanceData rage__fwGrassInstanceListDef__InstanceData)` | __ |
 | method | `void Parse(MetaFile meta, rage__fwGrassInstanceListDef__InstanceData rage__fwGrassInstanceListDef__InstanceData)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.rage__fwGrassInstanceListDef__InstanceData rage__fwGrassInstanceListDef__InstanceData)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

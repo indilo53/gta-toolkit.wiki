@@ -20,7 +20,6 @@ public class Mrage__spdSphere
 | --- | --- | --- |
 | method | ` Mrage__spdSphere ()` | __
 | method | ` Mrage__spdSphere ()` | __
-| method | ` Mrage__spdSphere ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class Mrage__spdSphere
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.rage__spdSphere rage__spdSphere)` | __ |
 | method | `void Parse(MetaFile meta, rage__spdSphere rage__spdSphere)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.rage__spdSphere rage__spdSphere)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

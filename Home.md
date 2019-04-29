@@ -60,11 +60,19 @@
 | [`GTA5Crypto`](RageLib.GTA5.Cryptography.GTA5Crypto) | _Represents a GTA5 encryption algorithm._ |
 | [`GTA5Hash`](RageLib.GTA5.Cryptography.GTA5Hash) | __ |
 | [`GTA5HashConstants`](RageLib.GTA5.Cryptography.GTA5HashConstants) | __ |
+| [`LookUpTableGenerator`](RageLib.GTA5.Cryptography.LookUpTableGenerator) | __ |
 ## `RageLib.GTA5.Cryptography.Helpers` namespace
 
 | class | description |
 | --- | --- |
 | [`CryptoIO`](RageLib.GTA5.Cryptography.Helpers.CryptoIO) | __ |
+| [`GTA5NGLUT`](RageLib.GTA5.Cryptography.Helpers.GTA5NGLUT) | __ |
+## `RageLib.GTA5.Helpers` namespace
+
+| class | description |
+| --- | --- |
+| [`RandomGauss`](RageLib.GTA5.Helpers.RandomGauss) | __ |
+| [`RandomGaussRow`](RageLib.GTA5.Helpers.RandomGaussRow) | __ |
 ## `RageLib.GTA5.PSOWrappers.Data` namespace
 
 | class | description |
@@ -548,6 +556,7 @@
 | [`Gxt2Entry`](RageLib.Resources.GTA5.PC.GameFiles.Gxt2Entry) | __ |
 | [`Gxt2File`](RageLib.Resources.GTA5.PC.GameFiles.Gxt2File) | __ |
 | [`YbnFile`](RageLib.Resources.GTA5.PC.GameFiles.YbnFile) | __ |
+| [`YddFile`](RageLib.Resources.GTA5.PC.GameFiles.YddFile) | __ |
 | [`YdrFile`](RageLib.Resources.GTA5.PC.GameFiles.YdrFile) | __ |
 | [`YmapFile`](RageLib.Resources.GTA5.PC.GameFiles.YmapFile) | __ |
 | [`YmtPedDefinitionFile`](RageLib.Resources.GTA5.PC.GameFiles.YmtPedDefinitionFile) | __ |

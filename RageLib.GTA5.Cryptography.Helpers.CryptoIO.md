@@ -27,8 +27,11 @@ public class CryptoIO
 | --- | --- | --- |
 | method | `[][] ReadNgKeys(byte[] data)` | __ |
 | method | `[][] ReadNgKeys(string fileName)` | __ |
+| method | `[][] ReadNgLuts(byte[] data)` | __ |
+| method | `[][] ReadNgLuts(string fileName)` | __ |
 | method | `[][][] ReadNgTables(byte[] data)` | __ |
 | method | `[][][] ReadNgTables(string fileName)` | __ |
+| method | `void WriteLuts(string fileName, GTA5NGLUT[][] lutData)` | __ |
 | method | `void WriteNgKeys(string fileName, byte[][] keys)` | __ |
 | method | `void WriteNgTables(string fileName, uint[][][] tableData)` | __ |
 #### Events

@@ -20,7 +20,6 @@ public class MCEntityDef
 | --- | --- | --- |
 | method | ` MCEntityDef ()` | __
 | method | ` MCEntityDef ()` | __
-| method | ` MCEntityDef ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCEntityDef
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CEntityDef CEntityDef)` | __ |
 | method | `void Parse(MetaFile meta, CEntityDef CEntityDef)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CEntityDef CEntityDef)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

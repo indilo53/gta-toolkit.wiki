@@ -20,7 +20,6 @@ public class Mrage__fwInstancedMapData
 | --- | --- | --- |
 | method | ` Mrage__fwInstancedMapData ()` | __
 | method | ` Mrage__fwInstancedMapData ()` | __
-| method | ` Mrage__fwInstancedMapData ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class Mrage__fwInstancedMapData
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.rage__fwInstancedMapData rage__fwInstancedMapData)` | __ |
 | method | `void Parse(MetaFile meta, rage__fwInstancedMapData rage__fwInstancedMapData)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.rage__fwInstancedMapData rage__fwInstancedMapData)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

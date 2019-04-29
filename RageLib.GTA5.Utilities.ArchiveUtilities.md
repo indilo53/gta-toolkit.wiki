@@ -25,10 +25,10 @@ public class ArchiveUtilities
 
 | :white_large_square: | prototype | description |
 | --- | --- | --- |
-| method | `void ForEachBinaryFile(string gameDirectoryName, ProcessBinaryFileDelegate processDelegate)` | __ |
-| method | `void ForEachFile(string gameDirectoryName, ProcessFileDelegate processDelegate)` | __ |
-| method | `void ForEachFile(string fullPathName, IArchiveDirectory directory, RageArchiveEncryption7 encryption, ProcessFileDelegate processDelegate)` | __ |
-| method | `void ForEachResourceFile(string gameDirectoryName, ProcessResourceFileDelegate processDelegate)` | __ |
+| method | `void ForEachBinaryFile(string gameDirectoryName, ProcessBinaryFileDelegate processDelegate, ErrorDelegate errorDelegate=null)` | __ |
+| method | `void ForEachFile(string gameDirectoryName, ProcessFileDelegate processDelegate, ErrorDelegate errorDelegate=null)` | __ |
+| method | `void ForEachFile(string fullPathName, IArchiveDirectory directory, RageArchiveEncryption7 encryption, ProcessFileDelegate processDelegate, ErrorDelegate errorDelegate=null)` | __ |
+| method | `void ForEachResourceFile(string gameDirectoryName, ProcessResourceFileDelegate processDelegate, ErrorDelegate errorDelegate=null)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

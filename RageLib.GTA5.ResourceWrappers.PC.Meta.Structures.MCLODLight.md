@@ -20,7 +20,6 @@ public class MCLODLight
 | --- | --- | --- |
 | method | ` MCLODLight ()` | __
 | method | ` MCLODLight ()` | __
-| method | ` MCLODLight ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCLODLight
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CLODLight CLODLight)` | __ |
 | method | `void Parse(MetaFile meta, CLODLight CLODLight)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CLODLight CLODLight)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

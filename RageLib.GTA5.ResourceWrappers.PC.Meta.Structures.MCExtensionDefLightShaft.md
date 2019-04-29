@@ -20,7 +20,6 @@ public class MCExtensionDefLightShaft
 | --- | --- | --- |
 | method | ` MCExtensionDefLightShaft ()` | __
 | method | ` MCExtensionDefLightShaft ()` | __
-| method | ` MCExtensionDefLightShaft ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCExtensionDefLightShaft
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefLightShaft CExtensionDefLightShaft)` | __ |
 | method | `void Parse(MetaFile meta, CExtensionDefLightShaft CExtensionDefLightShaft)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefLightShaft CExtensionDefLightShaft)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

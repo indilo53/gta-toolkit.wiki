@@ -20,7 +20,6 @@ public class MCLightAttrDef
 | --- | --- | --- |
 | method | ` MCLightAttrDef ()` | __
 | method | ` MCLightAttrDef ()` | __
-| method | ` MCLightAttrDef ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCLightAttrDef
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CLightAttrDef CLightAttrDef)` | __ |
 | method | `void Parse(MetaFile meta, CLightAttrDef CLightAttrDef)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CLightAttrDef CLightAttrDef)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

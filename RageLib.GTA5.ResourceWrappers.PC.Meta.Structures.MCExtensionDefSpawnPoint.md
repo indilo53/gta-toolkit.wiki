@@ -20,7 +20,6 @@ public class MCExtensionDefSpawnPoint
 | --- | --- | --- |
 | method | ` MCExtensionDefSpawnPoint ()` | __
 | method | ` MCExtensionDefSpawnPoint ()` | __
-| method | ` MCExtensionDefSpawnPoint ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCExtensionDefSpawnPoint
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefSpawnPoint CExtensionDefSpawnPoint)` | __ |
 | method | `void Parse(MetaFile meta, CExtensionDefSpawnPoint CExtensionDefSpawnPoint)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefSpawnPoint CExtensionDefSpawnPoint)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

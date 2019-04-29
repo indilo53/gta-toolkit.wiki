@@ -20,7 +20,6 @@ public class MCCreatureMetaData
 | --- | --- | --- |
 | method | ` MCCreatureMetaData ()` | __
 | method | ` MCCreatureMetaData ()` | __
-| method | ` MCCreatureMetaData ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCCreatureMetaData
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CCreatureMetaData CCreatureMetaData)` | __ |
 | method | `void Parse(MetaFile meta, CCreatureMetaData CCreatureMetaData)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CCreatureMetaData CCreatureMetaData)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

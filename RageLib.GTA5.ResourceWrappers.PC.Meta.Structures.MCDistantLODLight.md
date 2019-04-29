@@ -20,7 +20,6 @@ public class MCDistantLODLight
 | --- | --- | --- |
 | method | ` MCDistantLODLight ()` | __
 | method | ` MCDistantLODLight ()` | __
-| method | ` MCDistantLODLight ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCDistantLODLight
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CDistantLODLight CDistantLODLight)` | __ |
 | method | `void Parse(MetaFile meta, CDistantLODLight CDistantLODLight)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CDistantLODLight CDistantLODLight)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

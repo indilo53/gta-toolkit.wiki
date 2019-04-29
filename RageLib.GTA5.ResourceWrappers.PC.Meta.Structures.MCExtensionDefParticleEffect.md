@@ -20,7 +20,6 @@ public class MCExtensionDefParticleEffect
 | --- | --- | --- |
 | method | ` MCExtensionDefParticleEffect ()` | __
 | method | ` MCExtensionDefParticleEffect ()` | __
-| method | ` MCExtensionDefParticleEffect ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCExtensionDefParticleEffect
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefParticleEffect CExtensionDefParticleEffect)` | __ |
 | method | `void Parse(MetaFile meta, CExtensionDefParticleEffect CExtensionDefParticleEffect)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefParticleEffect CExtensionDefParticleEffect)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

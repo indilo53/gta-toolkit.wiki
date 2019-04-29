@@ -20,7 +20,6 @@ public class Mrage__phVerletClothCustomBounds
 | --- | --- | --- |
 | method | ` Mrage__phVerletClothCustomBounds ()` | __
 | method | ` Mrage__phVerletClothCustomBounds ()` | __
-| method | ` Mrage__phVerletClothCustomBounds ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class Mrage__phVerletClothCustomBounds
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.rage__phVerletClothCustomBounds rage__phVerletClothCustomBounds)` | __ |
 | method | `void Parse(MetaFile meta, rage__phVerletClothCustomBounds rage__phVerletClothCustomBounds)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.rage__phVerletClothCustomBounds rage__phVerletClothCustomBounds)` | __ |
 #### Events
 
 | :white_large_square: | name | description |

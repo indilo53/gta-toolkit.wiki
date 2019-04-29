@@ -20,7 +20,6 @@ public class MCExtensionDefLightEffect
 | --- | --- | --- |
 | method | ` MCExtensionDefLightEffect ()` | __
 | method | ` MCExtensionDefLightEffect ()` | __
-| method | ` MCExtensionDefLightEffect ()` | __
 #### Properties
 
 | :white_large_square: | name | description |
@@ -33,10 +32,8 @@ public class MCExtensionDefLightEffect
 | method | `void AddEnumAndStructureInfo(MetaBuilder mb)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
-| method | `void Build(MetaBuilder mb, bool isRoot=false)` | __ |
 | method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefLightEffect CExtensionDefLightEffect)` | __ |
 | method | `void Parse(MetaFile meta, CExtensionDefLightEffect CExtensionDefLightEffect)` | __ |
-| method | `void Parse(MetaFile meta, RageLib.Resources.GTA5.PC.Meta.CExtensionDefLightEffect CExtensionDefLightEffect)` | __ |
 #### Events
 
 | :white_large_square: | name | description |
